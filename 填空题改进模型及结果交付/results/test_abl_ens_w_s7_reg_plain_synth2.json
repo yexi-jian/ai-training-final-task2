@@ -1,0 +1,29 @@
+{
+  "split": "test",
+  "expected": 262,
+  "valid": 232,
+  "correct": 15,
+  "coverage": 0.885496,
+  "accuracy_valid": 0.064655,
+  "accuracy_expected": 0.057252,
+  "bleu1": {
+    "macro": 0.1520680923344621,
+    "strict_macro": 0.13465571534960005,
+    "corpus": 0.11126193727530281,
+    "valid_questions": 232
+  },
+  "by_subject": {
+    "数学": {
+      "expected": 234,
+      "valid": 232,
+      "correct": 15,
+      "accuracy": 0.064655
+    },
+    "英语": {
+      "expected": 28,
+      "valid": 0,
+      "correct": 0,
+      "accuracy": null
+    }
+  }
+}

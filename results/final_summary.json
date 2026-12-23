@@ -1,0 +1,421 @@
+{
+  "test_set": "shixunceshi/mT5微调数据/test.json",
+  "expected": 9996,
+  "bert_choice": {
+    "single": {
+      "predictions": 9587,
+      "correct": 3586,
+      "accuracy": 0.374048,
+      "metrics_file_accuracy": 0.3740481902576406,
+      "consistent": true,
+      "missing_ids": 0
+    },
+    "multi": {
+      "predictions": 147,
+      "correct": 6,
+      "accuracy": 0.040816,
+      "metrics_file_accuracy": 0.04081632653061224,
+      "consistent": true,
+      "missing_ids": 0
+    },
+    "official_scorer": {
+      "single": {
+        "expected": 9587,
+        "attempted": 9587,
+        "valid": 9587,
+        "correct": 3586,
+        "incorrect": 6001,
+        "anomalies": 0,
+        "accuracy": 0.374048
+      },
+      "multi": {
+        "expected": 147,
+        "attempted": 147,
+        "valid": 140,
+        "correct": 6,
+        "incorrect": 134,
+        "anomalies": 7,
+        "accuracy": 0.042857
+      }
+    }
+  },
+  "qwen_basic": {
+    "Qwen2.5-7B-Instruct": {
+      "model_id": "Qwen2.5-7B-Instruct",
+      "config": {
+        "prompt": "shixunceshi/mT5微调数据/test.json as-is",
+        "decoding": "greedy",
+        "max_input_tokens": 1024,
+        "max_new_tokens": 32,
+        "quantization": "bitsandbytes NF4 4-bit"
+      },
+      "predictions": 9996,
+      "unique_ids": 9996,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "summary": {
+        "expected": 9996,
+        "attempted": 9996,
+        "valid": 9970,
+        "correct": 7214,
+        "incorrect": 2756,
+        "anomalies": 26,
+        "coverage": 0.997399,
+        "anomaly_rate": 0.002601,
+        "accuracy": 0.723571,
+        "macro_by_type": 0.418892,
+        "by_type": {
+          "single_choice": {
+            "expected": 9587,
+            "attempted": 9587,
+            "valid": 9569,
+            "correct": 7103,
+            "incorrect": 2466,
+            "anomalies": 18,
+            "accuracy": 0.742293
+          },
+          "multiple_choice": {
+            "expected": 147,
+            "attempted": 147,
+            "valid": 147,
+            "correct": 27,
+            "incorrect": 120,
+            "anomalies": 0,
+            "accuracy": 0.183673
+          },
+          "fill_blank": {
+            "expected": 262,
+            "attempted": 262,
+            "valid": 254,
+            "correct": 84,
+            "incorrect": 170,
+            "anomalies": 8,
+            "accuracy": 0.330709
+          }
+        },
+        "anomaly_by_reason": {
+          "invalid_format": 2,
+          "parse_error": 24
+        },
+        "by_stage": {
+          "初中": {
+            "expected": 3734,
+            "valid": 3730,
+            "correct": 2946,
+            "accuracy": 0.789812
+          },
+          "高中": {
+            "expected": 6262,
+            "valid": 6240,
+            "correct": 4268,
+            "accuracy": 0.683974
+          }
+        },
+        "by_subject": {
+          "化学": {
+            "expected": 1486,
+            "valid": 1486,
+            "correct": 1059,
+            "accuracy": 0.712651
+          },
+          "历史": {
+            "expected": 2204,
+            "valid": 2204,
+            "correct": 1957,
+            "accuracy": 0.887931
+          },
+          "地理": {
+            "expected": 205,
+            "valid": 205,
+            "correct": 186,
+            "accuracy": 0.907317
+          },
+          "数学": {
+            "expected": 3088,
+            "valid": 3083,
+            "correct": 1585,
+            "accuracy": 0.51411
+          },
+          "物理": {
+            "expected": 595,
+            "valid": 594,
+            "correct": 446,
+            "accuracy": 0.750842
+          },
+          "生物": {
+            "expected": 1093,
+            "valid": 1092,
+            "correct": 843,
+            "accuracy": 0.771978
+          },
+          "英语": {
+            "expected": 837,
+            "valid": 818,
+            "correct": 672,
+            "accuracy": 0.821516
+          },
+          "道德与法治": {
+            "expected": 488,
+            "valid": 488,
+            "correct": 466,
+            "accuracy": 0.954918
+          }
+        }
+      },
+      "official_rescore_equal": true
+    },
+    "Qwen3.5-9B": {
+      "model_id": "Qwen3.5-9B",
+      "config": {
+        "prompt": "shixunceshi/mT5微调数据/test.json as-is",
+        "decoding": "greedy",
+        "max_input_tokens": 1024,
+        "max_new_tokens": 16,
+        "quantization": "bitsandbytes NF4 4-bit"
+      },
+      "predictions": 9996,
+      "unique_ids": 9996,
+      "missing_ids": 0,
+      "extra_ids": 0,
+      "summary": {
+        "expected": 9996,
+        "attempted": 9995,
+        "valid": 9943,
+        "correct": 7679,
+        "incorrect": 2264,
+        "anomalies": 53,
+        "coverage": 0.994698,
+        "anomaly_rate": 0.005302,
+        "accuracy": 0.772302,
+        "macro_by_type": 0.477368,
+        "by_type": {
+          "single_choice": {
+            "expected": 9587,
+            "attempted": 9586,
+            "valid": 9569,
+            "correct": 7551,
+            "incorrect": 2018,
+            "anomalies": 18,
+            "accuracy": 0.789111
+          },
+          "multiple_choice": {
+            "expected": 147,
+            "attempted": 147,
+            "valid": 147,
+            "correct": 33,
+            "incorrect": 114,
+            "anomalies": 0,
+            "accuracy": 0.22449
+          },
+          "fill_blank": {
+            "expected": 262,
+            "attempted": 262,
+            "valid": 227,
+            "correct": 95,
+            "incorrect": 132,
+            "anomalies": 35,
+            "accuracy": 0.418502
+          }
+        },
+        "anomaly_by_reason": {
+          "parse_error": 50,
+          "invalid_format": 2,
+          "not_attempted": 1
+        },
+        "by_stage": {
+          "初中": {
+            "expected": 3734,
+            "valid": 3734,
+            "correct": 3034,
+            "accuracy": 0.812533
+          },
+          "高中": {
+            "expected": 6262,
+            "valid": 6209,
+            "correct": 4645,
+            "accuracy": 0.748108
+          }
+        },
+        "by_subject": {
+          "化学": {
+            "expected": 1486,
+            "valid": 1486,
+            "correct": 1194,
+            "accuracy": 0.803499
+          },
+          "历史": {
+            "expected": 2204,
+            "valid": 2204,
+            "correct": 2050,
+            "accuracy": 0.930127
+          },
+          "地理": {
+            "expected": 205,
+            "valid": 205,
+            "correct": 192,
+            "accuracy": 0.936585
+          },
+          "数学": {
+            "expected": 3088,
+            "valid": 3081,
+            "correct": 1628,
+            "accuracy": 0.5284
+          },
+          "物理": {
+            "expected": 595,
+            "valid": 594,
+            "correct": 494,
+            "accuracy": 0.83165
+          },
+          "生物": {
+            "expected": 1093,
+            "valid": 1092,
+            "correct": 948,
+            "accuracy": 0.868132
+          },
+          "英语": {
+            "expected": 837,
+            "valid": 793,
+            "correct": 699,
+            "accuracy": 0.881463
+          },
+          "道德与法治": {
+            "expected": 488,
+            "valid": 488,
+            "correct": 474,
+            "accuracy": 0.971311
+          }
+        }
+      },
+      "official_rescore_equal": true
+    }
+  },
+  "group_final": {
+    "sources": {
+      "source_choice": "BERT baseline: outputs/bert_choice_single, outputs/bert_choice_multi",
+      "source_fill": "填空题改进模型及结果交付/predictions/Predictions_mt5-base-zh-fill-plain_run01.json",
+      "fill_model": "mT5-base-zh + plain answer prompt (final improved)",
+      "choice_model": "bert-base-chinese baseline",
+      "scoring": "shixunceshi/textbench_eval.py",
+      "choice_anomalies": "BERT multi 7 条空预测记为 invalid_format",
+      "fill_anomalies": "plain 模型 33 条 parse_error"
+    },
+    "missing_choice": 0,
+    "missing_fill": 0,
+    "summary": {
+      "expected": 9996,
+      "attempted": 9996,
+      "valid": 9956,
+      "correct": 3614,
+      "incorrect": 6342,
+      "anomalies": 40,
+      "coverage": 0.995998,
+      "anomaly_rate": 0.004002,
+      "accuracy": 0.362997,
+      "macro_by_type": 0.170992,
+      "by_type": {
+        "single_choice": {
+          "expected": 9587,
+          "attempted": 9587,
+          "valid": 9587,
+          "correct": 3586,
+          "incorrect": 6001,
+          "anomalies": 0,
+          "accuracy": 0.374048
+        },
+        "multiple_choice": {
+          "expected": 147,
+          "attempted": 147,
+          "valid": 140,
+          "correct": 6,
+          "incorrect": 134,
+          "anomalies": 7,
+          "accuracy": 0.042857
+        },
+        "fill_blank": {
+          "expected": 262,
+          "attempted": 262,
+          "valid": 229,
+          "correct": 22,
+          "incorrect": 207,
+          "anomalies": 33,
+          "accuracy": 0.09607
+        }
+      },
+      "anomaly_by_reason": {
+        "parse_error": 33,
+        "invalid_format": 7
+      },
+      "by_stage": {
+        "初中": {
+          "expected": 3734,
+          "valid": 3733,
+          "correct": 1337,
+          "accuracy": 0.358157
+        },
+        "高中": {
+          "expected": 6262,
+          "valid": 6223,
+          "correct": 2277,
+          "accuracy": 0.365901
+        }
+      },
+      "by_subject": {
+        "化学": {
+          "expected": 1486,
+          "valid": 1485,
+          "correct": 461,
+          "accuracy": 0.310438
+        },
+        "历史": {
+          "expected": 2204,
+          "valid": 2204,
+          "correct": 1241,
+          "accuracy": 0.563067
+        },
+        "地理": {
+          "expected": 205,
+          "valid": 205,
+          "correct": 86,
+          "accuracy": 0.419512
+        },
+        "数学": {
+          "expected": 3088,
+          "valid": 3077,
+          "correct": 742,
+          "accuracy": 0.241144
+        },
+        "物理": {
+          "expected": 595,
+          "valid": 595,
+          "correct": 184,
+          "accuracy": 0.309244
+        },
+        "生物": {
+          "expected": 1093,
+          "valid": 1093,
+          "correct": 403,
+          "accuracy": 0.36871
+        },
+        "英语": {
+          "expected": 837,
+          "valid": 809,
+          "correct": 248,
+          "accuracy": 0.306551
+        },
+        "道德与法治": {
+          "expected": 488,
+          "valid": 488,
+          "correct": 249,
+          "accuracy": 0.510246
+        }
+      }
+    },
+    "note": "选择题来自 BERT 单选/多选基线；填空题来自对方最终 plain 模型；使用官方 textbench_eval 统一重算。"
+  },
+  "notes": [
+    "Qwen3.5-9B 为避免 8GB 显存加载多模态视觉塔，使用从官方多模态检查点抽取的 Qwen3_5ForCausalLM 文本权重；纯文本评测口径不变。",
+    "BERT 只负责选择题，不含填空。",
+    "没有做模型改进、模型对比、加分任务、报告或 PPT。"
+  ]
+}

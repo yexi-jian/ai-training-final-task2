@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-23T13:11:22+08:00",
+  "source_dataset": "provenance/benchmark_main_v1.2.jsonl",
+  "source_sha256": "17d3a7689c2e912bcd39f73e62644db0436e1729d162d9539cc1131f1155cf7a",
+  "source_size_bytes": 931352,
+  "output_dataset": "dataset/questions.jsonl",
+  "records": 1200,
+  "single_choice": 800,
+  "fill_blank": 400,
+  "records_with_images": 1084,
+  "image_references": 5004,
+  "unique_images": 4922,
+  "image_files_hardlinked": 4922,
+  "image_files_copied": 0,
+  "image_paths_normalized": true,
+  "slot_records": 16,
+  "needs_review": 0,
+  "missing_manifest": 0,
+  "missing_images": 0,
+  "province_missing": 0,
+  "review_completed_at": "2026-11-27T14:29:57+08:00",
+  "manual_answer_slot_completions": 6,
+  "records_with_complete_answer_slots": 16,
+  "manual_answer_slot_ids": [
+    "M000937",
+    "M001005",
+    "M001041",
+    "M001054",
+    "M001110",
+    "M001192"
+  ]
+}

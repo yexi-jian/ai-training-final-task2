@@ -1,0 +1,2777 @@
+{
+  "baseline": {
+    "system": "baseline",
+    "n": 262,
+    "valid": 229,
+    "correct": 18,
+    "reasons": {
+      "incorrect": 211,
+      "correct": 18,
+      "invalid_format": 33
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 18
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 18
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    }
+  },
+  "fb_s7": {
+    "system": "fb_s7",
+    "n": 262,
+    "valid": 229,
+    "correct": 12,
+    "reasons": {
+      "correct": 12,
+      "incorrect": 217,
+      "invalid_format": 33
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 12
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 12
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 9,
+      "fixed": 3,
+      "broken": 9,
+      "fixed_ids": [
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_bd706fa38530d1e468eb0bbe",
+        "t_fdde324d1a15581924983577"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_40f20accb1a2527e5efa62df",
+        "t_94a22c492e10da9218be41e5",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_bd706fa38530d1e468eb0bbe": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "4"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "correct"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_fdde324d1a15581924983577": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "8"
+          ],
+          "baseline_prediction": [
+            "m"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "8"
+          ],
+          "new_reason": "correct"
+        }
+      }
+    }
+  },
+  "fb_reg": {
+    "system": "fb_reg",
+    "n": 262,
+    "valid": 229,
+    "correct": 14,
+    "reasons": {
+      "correct": 14,
+      "incorrect": 215,
+      "invalid_format": 33
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 14
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 14
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 12,
+      "fixed": 2,
+      "broken": 6,
+      "fixed_ids": [
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_40f20accb1a2527e5efa62df",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_d75c8ffc5498feeb5fdcf5eb",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "5"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d75c8ffc5498feeb5fdcf5eb": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "6"
+          ],
+          "baseline_prediction": [
+            "6"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "synth": {
+    "system": "synth",
+    "n": 262,
+    "valid": 234,
+    "correct": 15,
+    "reasons": {
+      "incorrect": 219,
+      "invalid_format": 28,
+      "correct": 15
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 15
+      },
+      "multi": {
+        "n": 33,
+        "valid": 5,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 234,
+        "correct": 15
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 8,
+      "fixed": 7,
+      "broken": 10,
+      "fixed_ids": [
+        "t_0d95dea810ce1d3cefc24a11",
+        "t_298ef40d835f74a1e9e48698",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_67855f2554c9332d483bc1e5",
+        "t_9920a1cd1dce63776f4dba71",
+        "t_d3f78b3cd26ea1eb87ea4605"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_3addb4e7eeb37edc17ec8265",
+        "t_40f20accb1a2527e5efa62df",
+        "t_94a22c492e10da9218be41e5",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c1f5b108eae8f4ca9bac5903",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6"
+      ],
+      "details": {
+        "t_0d95dea810ce1d3cefc24a11": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-\\frac { 4 } { 1 }"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "2022"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_3addb4e7eeb37edc17ec8265": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "6"
+          ],
+          "baseline_prediction": [
+            "6"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3/5"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_67855f2554c9332d483bc1e5": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "x≥2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "x≥2"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_9920a1cd1dce63776f4dba71": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "(x+3)(x-3)"
+          ],
+          "baseline_prediction": [
+            "x^{2}-9"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "(x+3)(x-3)"
+          ],
+          "new_reason": "correct"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "2022"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c1f5b108eae8f4ca9bac5903": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "m>-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "\\frac { 4 } { xy }"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "plain": {
+    "system": "plain",
+    "n": 262,
+    "valid": 229,
+    "correct": 19,
+    "reasons": {
+      "incorrect": 210,
+      "correct": 19,
+      "parse_error": 33
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 19
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 19
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 11,
+      "fixed": 8,
+      "broken": 7,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_758252cd155dac5379927efb",
+        "t_a249c83b385ca03242ebdd40",
+        "t_d3f78b3cd26ea1eb87ea4605",
+        "t_ef3f47e80809d7cebb11a37f",
+        "t_f94afe35f1e1f34220c9caa7"
+      ],
+      "broken_ids": [
+        "t_1a142b1ae706dc956c729199",
+        "t_94a22c492e10da9218be41e5",
+        "t_c1f5b108eae8f4ca9bac5903",
+        "t_c24b20969640550d450f08b3",
+        "t_d75c8ffc5498feeb5fdcf5eb",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_758252cd155dac5379927efb": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_a249c83b385ca03242ebdd40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "correct"
+        },
+        "t_c1f5b108eae8f4ca9bac5903": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "m+1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "x≥x≥x≥x≥y"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d75c8ffc5498feeb5fdcf5eb": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "6"
+          ],
+          "baseline_prediction": [
+            "6"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_ef3f47e80809d7cebb11a37f": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3/5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3/5"
+          ],
+          "new_reason": "correct"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f94afe35f1e1f34220c9caa7": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "√(2)"
+          ],
+          "baseline_prediction": [
+            "3"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "√(2)"
+          ],
+          "new_reason": "correct"
+        }
+      }
+    }
+  },
+  "plain_synth": {
+    "system": "plain_synth",
+    "n": 262,
+    "valid": 233,
+    "correct": 14,
+    "reasons": {
+      "incorrect": 219,
+      "parse_error": 29,
+      "correct": 14
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 14
+      },
+      "multi": {
+        "n": 33,
+        "valid": 4,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 233,
+        "correct": 14
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 7,
+      "fixed": 7,
+      "broken": 11,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_9edbd42870b5ba51c7031056",
+        "t_d18b52c8278abef0daf20fff",
+        "t_d3f78b3cd26ea1eb87ea4605",
+        "t_ef3f47e80809d7cebb11a37f"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_40f20accb1a2527e5efa62df",
+        "t_564bfda36ec39541b79e92d9",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c1f5b108eae8f4ca9bac5903",
+        "t_c24b20969640550d450f08b3",
+        "t_d12cca9c1dbf17472dfd2794",
+        "t_d75c8ffc5498feeb5fdcf5eb",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_564bfda36ec39541b79e92d9": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "y(x+1)"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_9edbd42870b5ba51c7031056": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "x(x+1)"
+          ],
+          "baseline_prediction": [
+            "x^{2}"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "x(x+1)"
+          ],
+          "new_reason": "correct"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "2022"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c1f5b108eae8f4ca9bac5903": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "m+1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "x(x+2)(x-2)"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d12cca9c1dbf17472dfd2794": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d18b52c8278abef0daf20fff": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "<"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "<"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d75c8ffc5498feeb5fdcf5eb": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "6"
+          ],
+          "baseline_prediction": [
+            "6"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "0.6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "a-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_ef3f47e80809d7cebb11a37f": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3/5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3/5"
+          ],
+          "new_reason": "correct"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "ens_eq_s7_reg_plain_synth": {
+    "system": "ens_eq_s7_reg_plain_synth",
+    "n": 262,
+    "valid": 229,
+    "correct": 15,
+    "reasons": {
+      "correct": 15,
+      "incorrect": 214,
+      "invalid_format": 33
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 15
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 15
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 9,
+      "fixed": 6,
+      "broken": 9,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_bd706fa38530d1e468eb0bbe",
+        "t_fdde324d1a15581924983577"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_40f20accb1a2527e5efa62df",
+        "t_94a22c492e10da9218be41e5",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_bd706fa38530d1e468eb0bbe": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "4"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "correct"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_fdde324d1a15581924983577": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "8"
+          ],
+          "baseline_prediction": [
+            "m"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "8"
+          ],
+          "new_reason": "correct"
+        }
+      }
+    }
+  },
+  "ens_w_s7_reg_plain_synth2": {
+    "system": "ens_w_s7_reg_plain_synth2",
+    "n": 262,
+    "valid": 232,
+    "correct": 15,
+    "reasons": {
+      "correct": 15,
+      "incorrect": 217,
+      "invalid_format": 30
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 15
+      },
+      "multi": {
+        "n": 33,
+        "valid": 3,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 232,
+        "correct": 15
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 9,
+      "fixed": 6,
+      "broken": 9,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_9920a1cd1dce63776f4dba71",
+        "t_d3f78b3cd26ea1eb87ea4605"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_40f20accb1a2527e5efa62df",
+        "t_94a22c492e10da9218be41e5",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-\\frac { 4 } { 1 }"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3/5"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_9920a1cd1dce63776f4dba71": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "(x+3)(x-3)"
+          ],
+          "baseline_prediction": [
+            "x^{2}-9"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "(x+3)(x-3)"
+          ],
+          "new_reason": "correct"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "\\frac { 4 } { xy }"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "ens_w_s7_reg_plain_synth2_plainsynth2": {
+    "system": "ens_w_s7_reg_plain_synth2_plainsynth2",
+    "n": 262,
+    "valid": 232,
+    "correct": 16,
+    "reasons": {
+      "correct": 16,
+      "incorrect": 216,
+      "parse_error": 29,
+      "invalid_format": 1
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 16
+      },
+      "multi": {
+        "n": 33,
+        "valid": 3,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 232,
+        "correct": 16
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 10,
+      "fixed": 6,
+      "broken": 8,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_9920a1cd1dce63776f4dba71",
+        "t_d3f78b3cd26ea1eb87ea4605"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_40f20accb1a2527e5efa62df",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c1f5b108eae8f4ca9bac5903",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_9920a1cd1dce63776f4dba71": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "(x+3)(x-3)"
+          ],
+          "baseline_prediction": [
+            "x^{2}-9"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "(x+3)(x-3)"
+          ],
+          "new_reason": "correct"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "2022"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c1f5b108eae8f4ca9bac5903": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "m+1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "\\frac { 4 } { xy }"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "ens_eq_5": {
+    "system": "ens_eq_5",
+    "n": 262,
+    "valid": 229,
+    "correct": 15,
+    "reasons": {
+      "correct": 15,
+      "incorrect": 214,
+      "parse_error": 13,
+      "invalid_format": 20
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 15
+      },
+      "multi": {
+        "n": 33,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 229,
+        "correct": 15
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 9,
+      "fixed": 6,
+      "broken": 9,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee",
+        "t_bd706fa38530d1e468eb0bbe",
+        "t_d3f78b3cd26ea1eb87ea4605"
+      ],
+      "broken_ids": [
+        "t_138ae5fcba9f89ab69303c64",
+        "t_1a142b1ae706dc956c729199",
+        "t_1be59c4b0ef07faca83cfd80",
+        "t_40f20accb1a2527e5efa62df",
+        "t_94a22c492e10da9218be41e5",
+        "t_a6bd1c67c3a19db6e321f0b2",
+        "t_c24b20969640550d450f08b3",
+        "t_d803697041e5f1528b261de6",
+        "t_f88ac167ad0ef96e319c32bd"
+      ],
+      "details": {
+        "t_138ae5fcba9f89ab69303c64": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1a142b1ae706dc956c729199": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "-1"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_1be59c4b0ef07faca83cfd80": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_40f20accb1a2527e5efa62df": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "1/3"
+          ],
+          "baseline_prediction": [
+            "1/3"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_94a22c492e10da9218be41e5": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_a6bd1c67c3a19db6e321f0b2": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2023"
+          ],
+          "baseline_prediction": [
+            "2023"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_bd706fa38530d1e468eb0bbe": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "4"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "4"
+          ],
+          "new_reason": "correct"
+        },
+        "t_c24b20969640550d450f08b3": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "6"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_d3f78b3cd26ea1eb87ea4605": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "9"
+          ],
+          "baseline_prediction": [
+            "10"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "9"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        },
+        "t_f88ac167ad0ef96e319c32bd": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "5"
+          ],
+          "baseline_prediction": [
+            "5"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "1"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  },
+  "ens_w_base_s7_reg_plain_synth2": {
+    "system": "ens_w_base_s7_reg_plain_synth2",
+    "n": 262,
+    "valid": 230,
+    "correct": 21,
+    "reasons": {
+      "correct": 21,
+      "incorrect": 209,
+      "invalid_format": 32
+    },
+    "by_blank_count": {
+      "1": {
+        "n": 229,
+        "valid": 229,
+        "correct": 21
+      },
+      "multi": {
+        "n": 33,
+        "valid": 1,
+        "correct": 0
+      }
+    },
+    "by_subject": {
+      "数学": {
+        "n": 234,
+        "valid": 230,
+        "correct": 21
+      },
+      "英语": {
+        "n": 28,
+        "valid": 0,
+        "correct": 0
+      }
+    },
+    "vs_baseline": {
+      "both_correct": 17,
+      "fixed": 4,
+      "broken": 1,
+      "fixed_ids": [
+        "t_298ef40d835f74a1e9e48698",
+        "t_4c79bcb5452c061a1fc1cc40",
+        "t_55cc96a060cb22e84e314a3b",
+        "t_5f96d85cbf680e28b67fe9ee"
+      ],
+      "broken_ids": [
+        "t_d803697041e5f1528b261de6"
+      ],
+      "details": {
+        "t_298ef40d835f74a1e9e48698": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "8"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_4c79bcb5452c061a1fc1cc40": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_55cc96a060cb22e84e314a3b": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "3"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "correct"
+        },
+        "t_5f96d85cbf680e28b67fe9ee": {
+          "change": "fixed",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "甲"
+          ],
+          "baseline_prediction": [
+            "甲/乙"
+          ],
+          "baseline_reason": "incorrect",
+          "new_prediction": [
+            "甲"
+          ],
+          "new_reason": "correct"
+        },
+        "t_d803697041e5f1528b261de6": {
+          "change": "broken",
+          "subject": "数学",
+          "blank_count": 1,
+          "canonical": [
+            "2"
+          ],
+          "baseline_prediction": [
+            "2"
+          ],
+          "baseline_reason": "correct",
+          "new_prediction": [
+            "3"
+          ],
+          "new_reason": "incorrect"
+        }
+      }
+    }
+  }
+}

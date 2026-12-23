@@ -1,0 +1,6 @@
+torch==2.9.1
+transformers==5.27.1
+sentencepiece==0.2.3
+protobuf==7.37.1
+datasets==5.2.0
+accelerate==1.16.0

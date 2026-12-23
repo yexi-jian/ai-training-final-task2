@@ -1,0 +1,149 @@
+python :
+所在位置 行:1 字符: 148
++ ... THONUTF8=1; python -u scripts\train_choice.py --config configs\bert_s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6920.09it/s]
+[transformers] BertForMultipleChoice LOAD REPORT from: bert-base-chinese
+Key                                        | Status     |
+-------------------------------------------+------------+-
+cls.seq_relationship.bias                  | UNEXPECTED |
+cls.predictions.transform.dense.weight     | UNEXPECTED |
+cls.predictions.transform.dense.bias       | UNEXPECTED |
+cls.predictions.bias                       | UNEXPECTED |
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |
+cls.seq_relationship.weight                | UNEXPECTED |
+classifier.bias                            | MISSING    |
+classifier.weight                          | MISSING    |
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstrea
+m task.
+task=single device=cuda train=9634 dev=941 model=bert-base-chinese max_options=5
+epoch 1/3 step 20/803 loss=1.3766
+epoch 1/3 step 40/803 loss=1.3911
+epoch 1/3 step 60/803 loss=1.4002
+epoch 1/3 step 80/803 loss=1.4023
+epoch 1/3 step 100/803 loss=1.4033
+epoch 1/3 step 120/803 loss=1.4012
+epoch 1/3 step 140/803 loss=1.4000
+epoch 1/3 step 160/803 loss=1.3983
+epoch 1/3 step 180/803 loss=1.3978
+epoch 1/3 step 200/803 loss=1.3976
+epoch 1/3 step 220/803 loss=1.3978
+epoch 1/3 step 240/803 loss=1.3976
+epoch 1/3 step 260/803 loss=1.3971
+epoch 1/3 step 280/803 loss=1.3962
+epoch 1/3 step 300/803 loss=1.3942
+epoch 1/3 step 320/803 loss=1.3940
+epoch 1/3 step 340/803 loss=1.3923
+epoch 1/3 step 360/803 loss=1.3908
+epoch 1/3 step 380/803 loss=1.3901
+epoch 1/3 step 400/803 loss=1.3878
+epoch 1/3 step 420/803 loss=1.3879
+epoch 1/3 step 440/803 loss=1.3876
+epoch 1/3 step 460/803 loss=1.3862
+epoch 1/3 step 480/803 loss=1.3854
+epoch 1/3 step 500/803 loss=1.3843
+epoch 1/3 step 520/803 loss=1.3836
+epoch 1/3 step 540/803 loss=1.3827
+epoch 1/3 step 560/803 loss=1.3817
+epoch 1/3 step 580/803 loss=1.3808
+epoch 1/3 step 600/803 loss=1.3800
+epoch 1/3 step 620/803 loss=1.3797
+epoch 1/3 step 640/803 loss=1.3787
+epoch 1/3 step 660/803 loss=1.3776
+epoch 1/3 step 680/803 loss=1.3769
+epoch 1/3 step 700/803 loss=1.3758
+epoch 1/3 step 720/803 loss=1.3741
+epoch 1/3 step 740/803 loss=1.3741
+epoch 1/3 step 760/803 loss=1.3725
+epoch 1/3 step 780/803 loss=1.3721
+epoch 1/3 step 800/803 loss=1.3707
+epoch 1/3 dev_acc=0.3294
+epoch 2/3 step 20/803 loss=1.2688
+epoch 2/3 step 40/803 loss=1.2632
+epoch 2/3 step 60/803 loss=1.2509
+epoch 2/3 step 80/803 loss=1.2539
+epoch 2/3 step 100/803 loss=1.2628
+epoch 2/3 step 120/803 loss=1.2535
+epoch 2/3 step 140/803 loss=1.2490
+epoch 2/3 step 160/803 loss=1.2502
+epoch 2/3 step 180/803 loss=1.2502
+epoch 2/3 step 200/803 loss=1.2471
+epoch 2/3 step 220/803 loss=1.2425
+epoch 2/3 step 240/803 loss=1.2464
+epoch 2/3 step 260/803 loss=1.2519
+epoch 2/3 step 280/803 loss=1.2572
+epoch 2/3 step 300/803 loss=1.2590
+epoch 2/3 step 320/803 loss=1.2581
+epoch 2/3 step 340/803 loss=1.2549
+epoch 2/3 step 360/803 loss=1.2550
+epoch 2/3 step 380/803 loss=1.2537
+epoch 2/3 step 400/803 loss=1.2559
+epoch 2/3 step 420/803 loss=1.2535
+epoch 2/3 step 440/803 loss=1.2529
+epoch 2/3 step 460/803 loss=1.2520
+epoch 2/3 step 480/803 loss=1.2523
+epoch 2/3 step 500/803 loss=1.2495
+epoch 2/3 step 520/803 loss=1.2494
+epoch 2/3 step 540/803 loss=1.2509
+epoch 2/3 step 560/803 loss=1.2511
+epoch 2/3 step 580/803 loss=1.2525
+epoch 2/3 step 600/803 loss=1.2517
+epoch 2/3 step 620/803 loss=1.2517
+epoch 2/3 step 640/803 loss=1.2499
+epoch 2/3 step 660/803 loss=1.2502
+epoch 2/3 step 680/803 loss=1.2487
+epoch 2/3 step 700/803 loss=1.2476
+epoch 2/3 step 720/803 loss=1.2471
+epoch 2/3 step 740/803 loss=1.2461
+epoch 2/3 step 760/803 loss=1.2449
+epoch 2/3 step 780/803 loss=1.2455
+epoch 2/3 step 800/803 loss=1.2455
+epoch 2/3 dev_acc=0.3666
+epoch 3/3 step 20/803 loss=1.0797
+epoch 3/3 step 40/803 loss=1.0958
+epoch 3/3 step 60/803 loss=1.0652
+epoch 3/3 step 80/803 loss=1.0744
+epoch 3/3 step 100/803 loss=1.0661
+epoch 3/3 step 120/803 loss=1.0731
+epoch 3/3 step 140/803 loss=1.0695
+epoch 3/3 step 160/803 loss=1.0710
+epoch 3/3 step 180/803 loss=1.0622
+epoch 3/3 step 200/803 loss=1.0632
+epoch 3/3 step 220/803 loss=1.0588
+epoch 3/3 step 240/803 loss=1.0561
+epoch 3/3 step 260/803 loss=1.0580
+epoch 3/3 step 280/803 loss=1.0617
+epoch 3/3 step 300/803 loss=1.0640
+epoch 3/3 step 320/803 loss=1.0609
+epoch 3/3 step 340/803 loss=1.0584
+epoch 3/3 step 360/803 loss=1.0609
+epoch 3/3 step 380/803 loss=1.0622
+epoch 3/3 step 400/803 loss=1.0622
+epoch 3/3 step 420/803 loss=1.0622
+epoch 3/3 step 440/803 loss=1.0586
+epoch 3/3 step 460/803 loss=1.0616
+epoch 3/3 step 480/803 loss=1.0620
+epoch 3/3 step 500/803 loss=1.0622
+epoch 3/3 step 520/803 loss=1.0606
+epoch 3/3 step 540/803 loss=1.0596
+epoch 3/3 step 560/803 loss=1.0603
+epoch 3/3 step 580/803 loss=1.0567
+epoch 3/3 step 600/803 loss=1.0570
+epoch 3/3 step 620/803 loss=1.0578
+epoch 3/3 step 640/803 loss=1.0585
+epoch 3/3 step 660/803 loss=1.0597
+epoch 3/3 step 680/803 loss=1.0593
+epoch 3/3 step 700/803 loss=1.0583
+epoch 3/3 step 720/803 loss=1.0577
+epoch 3/3 step 740/803 loss=1.0585
+epoch 3/3 step 760/803 loss=1.0572
+epoch 3/3 step 780/803 loss=1.0584
+epoch 3/3 step 800/803 loss=1.0568
+epoch 3/3 dev_acc=0.3656
+完成，最佳 dev_acc=0.3666，输出：outputs\bert_choice_single

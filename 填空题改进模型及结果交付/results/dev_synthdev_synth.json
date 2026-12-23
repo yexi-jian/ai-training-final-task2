@@ -1,0 +1,30 @@
+{
+  "label": "synth",
+  "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\synth_lr5e5_s42",
+  "data_file": "E:\\中级实训\\填空题改进模型及结果交付\\data\\synth\\fill_dev_synth.jsonl",
+  "repair_length": false,
+  "decoding": {
+    "max_input_len": 1024,
+    "batch_size": 8,
+    "num_beams": 4,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": null
+  },
+  "expected": 47,
+  "valid": 42,
+  "length_valid": 42,
+  "length_valid_rate": 0.893617,
+  "correct": 0,
+  "accuracy_valid": 0.0,
+  "accuracy_expected": 0.0,
+  "coverage": 0.893617,
+  "bleu1": {
+    "macro": 0.27937578105883615,
+    "strict_macro": 0.24965495328661955,
+    "corpus": 0.2951772636288355,
+    "valid_questions": 42
+  },
+  "seconds": 14.03
+}

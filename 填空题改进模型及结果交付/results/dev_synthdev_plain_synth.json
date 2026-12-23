@@ -1,0 +1,30 @@
+{
+  "label": "plain_synth",
+  "model_dir": "runs\\plain_synth_lr5e5_s42",
+  "data_file": "data\\synth\\fill_dev_synth_plain.jsonl",
+  "repair_length": false,
+  "decoding": {
+    "max_input_len": 1024,
+    "batch_size": 8,
+    "num_beams": 4,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": null
+  },
+  "expected": 47,
+  "valid": 23,
+  "length_valid": 23,
+  "length_valid_rate": 0.489362,
+  "correct": 0,
+  "accuracy_valid": 0.0,
+  "accuracy_expected": 0.0,
+  "coverage": 0.489362,
+  "bleu1": {
+    "macro": 0.1496719939322984,
+    "strict_macro": 0.07324374171155029,
+    "corpus": 0.19907917815373835,
+    "valid_questions": 23
+  },
+  "seconds": 22.65
+}

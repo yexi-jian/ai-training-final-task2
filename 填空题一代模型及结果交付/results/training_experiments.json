@@ -1,0 +1,61 @@
+{
+  "direct_lr5e-5_dropout0.2_effective8": {
+    "initialization": "iic Chinese-secondary-pretrained mT5-base",
+    "args": {
+      "lr": 5e-05,
+      "dropout": 0.2,
+      "batch_effective": 8,
+      "optimizer": "adafactor",
+      "gradient_checkpointing": true
+    },
+    "best_epoch": 5,
+    "dev_em": 0.130435,
+    "dev_bleu1_macro": 0.1635019402775477,
+    "selected": false
+  },
+  "direct_lr5e-5_dropout0.1_effective2": {
+    "initialization": "iic Chinese-secondary-pretrained mT5-base",
+    "args": {
+      "lr": 5e-05,
+      "dropout": 0.1,
+      "batch_effective": 2,
+      "optimizer": "adafactor",
+      "gradient_checkpointing": true
+    },
+    "best_epoch": 4,
+    "dev_em": 0.130435,
+    "dev_bleu1_macro": 0.18220014232834558,
+    "selected": true
+  },
+  "dapt_1epoch_then_lr5e-5_dropout0.1_effective2": {
+    "initialization": "models/dapt_mt5 (DAPT on 9,999 train texts)",
+    "args": {
+      "dapt_epochs": 1,
+      "dapt_rows": 9999,
+      "dapt_max_len": 256,
+      "lr": 5e-05,
+      "dropout": 0.1,
+      "batch_effective": 2,
+      "optimizer": "adafactor",
+      "gradient_checkpointing": true
+    },
+    "best_epoch": 4,
+    "dev_em": 0.108696,
+    "dev_bleu1_macro": 0.13414728062505885,
+    "selected": false
+  },
+  "direct_lr1e-4_dropout0.1_effective8": {
+    "initialization": "iic Chinese-secondary-pretrained mT5-base",
+    "args": {
+      "lr": 0.0001,
+      "dropout": 0.1,
+      "batch_effective": 8,
+      "optimizer": "adafactor",
+      "gradient_checkpointing": true
+    },
+    "best_epoch": 2,
+    "dev_em": 0.108696,
+    "dev_bleu1_macro": 0.1365275498746548,
+    "selected": false
+  }
+}

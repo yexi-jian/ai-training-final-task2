@@ -1,0 +1,28 @@
+{
+  "label": "ensx_base_plain_synth_f1",
+  "data_file": "E:\\中级实训\\填空题改进模型及结果交付\\data\\processed\\fill_dev.jsonl",
+  "pred_files": [
+    "E:\\中级实训\\填空题一代模型及结果交付\\results\\fill_dev_predictions.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\plain_lr5e5_s42\\dev_predictions.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\synth_lr5e5_s42\\dev_predictions.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\frombase_orig_lr5e5_s42\\dev_predictions.jsonl"
+  ],
+  "weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "expected": 46,
+  "valid": 46,
+  "correct": 4,
+  "accuracy_valid": 0.086957,
+  "accuracy_expected": 0.086957,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.16676245472126325,
+    "strict_macro": 0.16676245472126325,
+    "corpus": 0.1052908307600857,
+    "valid_questions": 46
+  }
+}

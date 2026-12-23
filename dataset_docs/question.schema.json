@@ -1,0 +1,719 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/mathbench/junior-high-math/question.schema.json",
+  "title": "初中数学选择填空题模板版记录",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "question_type",
+    "question",
+    "choices",
+    "answers",
+    "img_url",
+    "metadata"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^M[0-9]{6}$"
+    },
+    "question_type": {
+      "enum": [
+        "single_choice",
+        "multiple_choice",
+        "fill_blank",
+        "short_answer"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "choices": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[A-Z]$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "answers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "img_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "exam",
+        "position",
+        "content",
+        "answer",
+        "assets",
+        "quality",
+        "provenance",
+        "extensions"
+      ],
+      "properties": {
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "type",
+            "url",
+            "file_path",
+            "page_numbers",
+            "original_question_id",
+            "collected_at",
+            "license",
+            "attribution"
+          ],
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "type": {
+              "enum": [
+                "official",
+                "website",
+                "book",
+                "pdf",
+                "manual",
+                "synthetic",
+                null
+              ]
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "file_path": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "page_numbers": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "original_question_id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "collected_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "license": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "attribution": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          }
+        },
+        "exam": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "year",
+            "date",
+            "exam_type",
+            "paper_code",
+            "paper_version",
+            "province",
+            "city",
+            "region",
+            "education_stage",
+            "grade",
+            "subject",
+            "curriculum_standard",
+            "textbook_version",
+            "language",
+            "session",
+            "duration_minutes",
+            "total_score"
+          ],
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "year": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1900,
+              "maximum": 2200
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "exam_type": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "paper_code": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "paper_version": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "province": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "city": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "region": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "education_stage": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "grade": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "subject": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "curriculum_standard": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "textbook_version": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "language": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "session": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "duration_minutes": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "exclusiveMinimum": 0
+            },
+            "total_score": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "position": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "section",
+            "question_number",
+            "subquestion_number",
+            "parent_id",
+            "group_id"
+          ],
+          "properties": {
+            "section": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "question_number": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "subquestion_number": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "parent_id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "group_id": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            }
+          }
+        },
+        "content": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "knowledge_points",
+            "competencies",
+            "difficulty",
+            "difficulty_basis",
+            "score",
+            "estimated_time_seconds",
+            "tags"
+          ],
+          "properties": {
+            "knowledge_points": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "competencies": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "difficulty": {
+              "enum": [
+                "easy",
+                "medium",
+                "hard",
+                null
+              ]
+            },
+            "difficulty_basis": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "score": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "estimated_time_seconds": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "exclusiveMinimum": 0
+            },
+            "tags": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "answer": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "explanation",
+            "answer_source",
+            "scoring_rubric",
+            "answer_slots"
+          ],
+          "properties": {
+            "explanation": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "answer_source": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "scoring_rubric": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "answer_slots": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "slot_id",
+                  "answers",
+                  "score"
+                ],
+                "properties": {
+                  "slot_id": {
+                    "type": "string",
+                    "pattern": "^blank_[1-9][0-9]*$"
+                  },
+                  "answers": {
+                    "type": "array",
+                    "minItems": 1,
+                    "uniqueItems": true,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "score": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "assets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "asset_id",
+              "path",
+              "type",
+              "role",
+              "choice_id",
+              "caption",
+              "alt_text"
+            ],
+            "properties": {
+              "asset_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+              },
+              "type": {
+                "const": "image"
+              },
+              "role": {
+                "enum": [
+                  "question",
+                  "choice",
+                  "explanation"
+                ]
+              },
+              "choice_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[A-Z]$"
+              },
+              "caption": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "alt_text": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "transcription_method",
+            "has_ocr",
+            "ocr_confidence",
+            "reviewed_by",
+            "reviewed_at",
+            "issues"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pending",
+                "verified",
+                "needs_review",
+                "rejected"
+              ]
+            },
+            "transcription_method": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "has_ocr": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "ocr_confidence": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "reviewed_by": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "reviewed_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "issues": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "created_at",
+            "updated_at",
+            "annotator",
+            "original_text",
+            "transformations"
+          ],
+          "properties": {
+            "created_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "updated_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "annotator": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "original_text": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "minLength": 1
+            },
+            "transformations": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "extensions": {
+          "type": "object"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "question_type": {
+            "const": "single_choice"
+          }
+        },
+        "required": [
+          "question_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "choices": {
+            "minProperties": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "question_type": {
+            "const": "fill_blank"
+          }
+        },
+        "required": [
+          "question_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "choices": {
+            "maxProperties": 0
+          }
+        }
+      }
+    }
+  ]
+}

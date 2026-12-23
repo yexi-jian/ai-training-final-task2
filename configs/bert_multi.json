@@ -1,0 +1,16 @@
+{
+  "task": "multi",
+  "model_name_or_path": "bert-base-chinese",
+  "local_files_only": true,
+  "train_file": "data/choice/multi_train.jsonl",
+  "dev_file": "data/choice/multi_dev.jsonl",
+  "test_file": "data/choice/multi_test.jsonl",
+  "max_length": 256,
+  "max_options": 5,
+  "batch_size": 4,
+  "learning_rate": 5e-05,
+  "epochs": 15,
+  "seed": 42,
+  "threshold": 0.5,
+  "output_dir": "outputs/bert_choice_multi"
+}

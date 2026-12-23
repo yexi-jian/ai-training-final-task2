@@ -1,0 +1,223 @@
+model=Qwen3.5-9B arch=causal expected=9996 done=8919 todo=1077
+python : [transformers] The fast path is not available because one of the required library is not installed. Falling ba
+ck to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https:
+//github.com/Dao-AILab/causal-conv1d
+所在位置 行:1 字符: 262
++ ... THONUTF8=1; python -u scripts\run_qwen_textbench.py --model-dir model ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([transformers] ...b/causal-conv1d:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/427 [00:01<13:50,  1.95s/it]
+Loading weights:   0%|          | 2/427 [00:03<13:55,  1.97s/it]
+Loading weights:   2%|▏         | 7/427 [00:04<02:52,  2.44it/s]
+Loading weights:   2%|▏         | 10/427 [00:04<01:47,  3.87it/s]
+Loading weights:   3%|▎         | 13/427 [00:04<01:14,  5.53it/s]
+Loading weights:   4%|▎         | 15/427 [00:04<01:06,  6.22it/s]
+Loading weights:   6%|▌         | 24/427 [00:04<00:27, 14.55it/s]
+Loading weights:   7%|▋         | 28/427 [00:04<00:26, 15.12it/s]
+Loading weights:   7%|▋         | 31/427 [00:05<00:23, 16.90it/s]
+Loading weights:   9%|▉         | 38/427 [00:05<00:15, 24.63it/s]
+Loading weights:  10%|▉         | 42/427 [00:05<00:17, 21.80it/s]
+Loading weights:  11%|█         | 46/427 [00:05<00:18, 20.72it/s]
+Loading weights:  11%|█▏        | 49/427 [00:05<00:19, 19.11it/s]
+Loading weights:  13%|█▎        | 54/427 [00:05<00:15, 23.85it/s]
+Loading weights:  15%|█▍        | 63/427 [00:06<00:10, 35.34it/s]
+Loading weights:  16%|█▌        | 68/427 [00:06<00:14, 24.54it/s]
+Loading weights:  18%|█▊        | 77/427 [00:06<00:10, 33.94it/s]
+Loading weights:  19%|█▉        | 82/427 [00:06<00:14, 24.00it/s]
+Loading weights:  21%|██▏       | 91/427 [00:07<00:10, 33.13it/s]
+Loading weights:  23%|██▎       | 97/427 [00:07<00:12, 26.65it/s]
+Loading weights:  24%|██▍       | 102/427 [00:07<00:14, 21.80it/s]
+Loading weights:  25%|██▌       | 107/427 [00:07<00:12, 24.78it/s]
+Loading weights:  27%|██▋       | 116/427 [00:08<00:09, 33.25it/s]
+Loading weights:  28%|██▊       | 121/427 [00:08<00:12, 24.82it/s]
+Loading weights:  30%|███       | 130/427 [00:08<00:08, 33.86it/s]
+Loading weights:  32%|███▏      | 135/427 [00:08<00:11, 25.77it/s]
+Loading weights:  34%|███▎      | 144/427 [00:08<00:08, 34.28it/s]
+Loading weights:  35%|███▌      | 150/427 [00:09<00:10, 25.55it/s]
+Loading weights:  36%|███▌      | 154/427 [00:09<00:13, 20.05it/s]
+Loading weights:  37%|███▋      | 160/427 [00:09<00:11, 24.01it/s]
+Loading weights:  40%|███▉      | 169/427 [00:10<00:08, 32.19it/s]
+Loading weights:  41%|████      | 174/427 [00:10<00:10, 23.66it/s]
+Loading weights:  43%|████▎     | 183/427 [00:10<00:07, 31.16it/s]
+Loading weights:  44%|████▍     | 188/427 [00:10<00:10, 22.02it/s]
+Loading weights:  46%|████▌     | 197/427 [00:11<00:07, 29.46it/s]
+Loading weights:  47%|████▋     | 202/427 [00:11<00:13, 17.04it/s]
+Loading weights:  48%|████▊     | 206/427 [00:12<00:16, 13.49it/s]
+Loading weights:  49%|████▉     | 209/427 [00:12<00:18, 11.79it/s]
+Loading weights:  50%|████▉     | 213/427 [00:12<00:15, 13.71it/s]
+Loading weights:  52%|█████▏    | 222/427 [00:13<00:09, 21.59it/s]
+Loading weights:  53%|█████▎    | 226/427 [00:13<00:10, 19.58it/s]
+Loading weights:  54%|█████▍    | 230/427 [00:13<00:09, 21.53it/s]
+Loading weights:  55%|█████▌    | 236/427 [00:13<00:07, 26.04it/s]
+Loading weights:  56%|█████▌    | 240/427 [00:13<00:08, 21.19it/s]
+Loading weights:  57%|█████▋    | 243/427 [00:13<00:08, 21.72it/s]
+Loading weights:  59%|█████▊    | 250/427 [00:14<00:06, 28.68it/s]
+Loading weights:  59%|█████▉    | 254/427 [00:14<00:07, 22.57it/s]
+Loading weights:  60%|██████    | 257/427 [00:14<00:07, 22.94it/s]
+Loading weights:  61%|██████    | 260/427 [00:14<00:10, 15.77it/s]
+Loading weights:  62%|██████▏   | 266/427 [00:15<00:07, 21.13it/s]
+Loading weights:  64%|██████▍   | 274/427 [00:15<00:05, 30.47it/s]
+Loading weights:  65%|██████▌   | 279/427 [00:15<00:06, 23.76it/s]
+Loading weights:  66%|██████▋   | 283/427 [00:15<00:05, 24.95it/s]
+Loading weights:  68%|██████▊   | 289/427 [00:15<00:04, 29.05it/s]
+Loading weights:  69%|██████▊   | 293/427 [00:16<00:06, 22.03it/s]
+Loading weights:  69%|██████▉   | 296/427 [00:16<00:05, 22.33it/s]
+Loading weights:  71%|███████   | 303/427 [00:16<00:04, 28.85it/s]
+Loading weights:  72%|███████▏  | 307/427 [00:16<00:05, 23.70it/s]
+Loading weights:  73%|███████▎  | 310/427 [00:16<00:04, 23.98it/s]
+Loading weights:  73%|███████▎  | 313/427 [00:17<00:06, 16.64it/s]
+Loading weights:  75%|███████▍  | 319/427 [00:17<00:04, 22.26it/s]
+Loading weights:  77%|███████▋  | 327/427 [00:17<00:03, 32.27it/s]
+Loading weights:  78%|███████▊  | 332/427 [00:17<00:03, 24.82it/s]
+Loading weights:  79%|███████▊  | 336/427 [00:17<00:03, 26.16it/s]
+Loading weights:  80%|████████  | 342/427 [00:17<00:02, 30.51it/s]
+Loading weights:  81%|████████  | 346/427 [00:18<00:03, 23.55it/s]
+Loading weights:  82%|████████▏ | 350/427 [00:18<00:03, 25.24it/s]
+Loading weights:  83%|████████▎ | 356/427 [00:18<00:02, 30.05it/s]
+Loading weights:  84%|████████▍ | 360/427 [00:18<00:02, 23.35it/s]
+Loading weights:  85%|████████▌ | 363/427 [00:18<00:02, 23.32it/s]
+Loading weights:  86%|████████▌ | 366/427 [00:19<00:03, 16.17it/s]
+Loading weights:  87%|████████▋ | 372/427 [00:19<00:02, 21.57it/s]
+Loading weights:  89%|████████▉ | 380/427 [00:19<00:01, 31.43it/s]
+Loading weights:  90%|█████████ | 385/427 [00:20<00:03, 13.30it/s]
+Loading weights:  91%|█████████ | 389/427 [00:20<00:02, 15.59it/s]
+Loading weights:  93%|█████████▎| 395/427 [00:20<00:01, 20.25it/s]
+Loading weights:  93%|█████████▎| 399/427 [00:20<00:01, 18.25it/s]
+Loading weights:  94%|█████████▍| 403/427 [00:21<00:01, 20.45it/s]
+Loading weights:  96%|█████████▌| 409/427 [00:21<00:00, 25.26it/s]
+Loading weights:  97%|█████████▋| 413/427 [00:21<00:00, 20.84it/s]
+Loading weights:  97%|█████████▋| 416/427 [00:21<00:00, 21.33it/s]
+Loading weights:  98%|█████████▊| 419/427 [00:22<00:00, 13.52it/s]
+Loading weights: 100%|█████████▉| 425/427 [00:22<00:00, 18.71it/s]
+Loading weights: 100%|██████████| 427/427 [00:22<00:00, 19.16it/s]
+loaded on cuda:0, dtype=torch.bfloat16
+[64/1077] last=t_139ea67d75646981fb852387 elapsed=46s avg=0.72s
+[128/1077] last=t_6bad9382666c0a09432d86d9 elapsed=93s avg=0.73s
+[192/1077] last=t_1158d9330c7da2a0c3a8482f elapsed=141s avg=0.74s
+[256/1077] last=t_712c891c92d01f8af9820b67 elapsed=189s avg=0.74s
+[320/1077] last=t_f62541a61e880bbcb4b8db61 elapsed=236s avg=0.74s
+[384/1077] last=t_f3fce44fdb4ce3abc5580b22 elapsed=280s avg=0.73s
+[448/1077] last=t_fb4b7d519769e17e1ff2c04f elapsed=325s avg=0.72s
+[512/1077] last=t_d4c24e7d22a2393550305d01 elapsed=369s avg=0.72s
+[576/1077] last=t_a5eb828d61567c0349c4ce6e elapsed=416s avg=0.72s
+[640/1077] last=t_63ba4fbcc28e7bd505968cb0 elapsed=461s avg=0.72s
+[704/1077] last=t_187181c943669c3a9f423084 elapsed=505s avg=0.72s
+[768/1077] last=t_9f6420e3fb03f0fbcf280e1c elapsed=552s avg=0.72s
+[832/1077] last=t_5f64ad2885e0fb1d8328a7a8 elapsed=597s avg=0.72s
+[896/1077] last=t_265237475c59316f43bb5652 elapsed=641s avg=0.72s
+[960/1077] last=t_ec36a9a51a245f9198048e92 elapsed=686s avg=0.71s
+[1024/1077] last=t_2d1593f06b240af029035dd8 elapsed=729s avg=0.71s
+[1077/1077] last=t_859bd9822a76d8950ff544bc elapsed=765s avg=0.71s
+written results\Predictions_Qwen3.5-9B_test.json
+{
+  "expected": 9996,
+  "attempted": 9995,
+  "valid": 9943,
+  "correct": 7679,
+  "incorrect": 2264,
+  "anomalies": 53,
+  "coverage": 0.994698,
+  "anomaly_rate": 0.005302,
+  "accuracy": 0.772302,
+  "macro_by_type": 0.477368,
+  "by_type": {
+    "single_choice": {
+      "expected": 9587,
+      "attempted": 9586,
+      "valid": 9569,
+      "correct": 7551,
+      "incorrect": 2018,
+      "anomalies": 18,
+      "accuracy": 0.789111
+    },
+    "multiple_choice": {
+      "expected": 147,
+      "attempted": 147,
+      "valid": 147,
+      "correct": 33,
+      "incorrect": 114,
+      "anomalies": 0,
+      "accuracy": 0.22449
+    },
+    "fill_blank": {
+      "expected": 262,
+      "attempted": 262,
+      "valid": 227,
+      "correct": 95,
+      "incorrect": 132,
+      "anomalies": 35,
+      "accuracy": 0.418502
+    }
+  },
+  "anomaly_by_reason": {
+    "parse_error": 50,
+    "invalid_format": 2,
+    "not_attempted": 1
+  },
+  "by_stage": {
+    "初中": {
+      "expected": 3734,
+      "valid": 3734,
+      "correct": 3034,
+      "accuracy": 0.812533
+    },
+    "高中": {
+      "expected": 6262,
+      "valid": 6209,
+      "correct": 4645,
+      "accuracy": 0.748108
+    }
+  },
+  "by_subject": {
+    "化学": {
+      "expected": 1486,
+      "valid": 1486,
+      "correct": 1194,
+      "accuracy": 0.803499
+    },
+    "历史": {
+      "expected": 2204,
+      "valid": 2204,
+      "correct": 2050,
+      "accuracy": 0.930127
+    },
+    "地理": {
+      "expected": 205,
+      "valid": 205,
+      "correct": 192,
+      "accuracy": 0.936585
+    },
+    "数学": {
+      "expected": 3088,
+      "valid": 3081,
+      "correct": 1628,
+      "accuracy": 0.5284
+    },
+    "物理": {
+      "expected": 595,
+      "valid": 594,
+      "correct": 494,
+      "accuracy": 0.83165
+    },
+    "生物": {
+      "expected": 1093,
+      "valid": 1092,
+      "correct": 948,
+      "accuracy": 0.868132
+    },
+    "英语": {
+      "expected": 837,
+      "valid": 793,
+      "correct": 699,
+      "accuracy": 0.881463
+    },
+    "道德与法治": {
+      "expected": 488,
+      "valid": 488,
+      "correct": 474,
+      "accuracy": 0.971311
+    }
+  }
+}

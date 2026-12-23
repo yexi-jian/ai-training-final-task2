@@ -1,0 +1,43 @@
+{
+  "prompt_version": "fill_mt5_prompt_v1 + plain-answer variant (plain models)",
+  "ensemble": {
+    "type": "weighted_majority_vote",
+    "members": [
+      {
+        "name": "fb_s7",
+        "kind": "json",
+        "weight": 1.0,
+        "run_id": "fb_s7",
+        "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\fb_s7",
+        "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_fb_s7.jsonl"
+      },
+      {
+        "name": "fb_reg",
+        "kind": "json",
+        "weight": 1.0,
+        "run_id": "fb_reg",
+        "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\fb_reg",
+        "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_fb_reg.jsonl"
+      },
+      {
+        "name": "plain",
+        "kind": "plain",
+        "weight": 1.0,
+        "run_id": "plain",
+        "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\plain_lr5e5_s42",
+        "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_plain.jsonl"
+      },
+      {
+        "name": "synth",
+        "kind": "json",
+        "weight": 2.0,
+        "run_id": "synth_lr5e5_s42",
+        "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\synth_lr5e5_s42",
+        "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_synth.jsonl"
+      }
+    ],
+    "tie_break": "first-seen member order"
+  },
+  "fill_branch": true,
+  "selection_note": "Members and weights selected on the 46-question public dev set; dev result is stored in results/dev_ens_w_s7_reg_plain_synth2.json. Test labels were used only for the frozen final evaluation."
+}

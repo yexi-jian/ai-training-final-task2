@@ -1,0 +1,41 @@
+{
+  "model": "bert-base-chinese",
+  "task": "选择题基线（单选+多选，无改进/无对比）",
+  "single": {
+    "predictions": 9587,
+    "correct": 3586,
+    "accuracy": 0.374048,
+    "metrics_file_accuracy": 0.3740481902576406,
+    "consistent": true,
+    "missing_ids": 0
+  },
+  "multi": {
+    "predictions": 147,
+    "correct": 6,
+    "accuracy": 0.040816,
+    "metrics_file_accuracy": 0.04081632653061224,
+    "consistent": true,
+    "missing_ids": 0
+  },
+  "official_scorer": {
+    "single": {
+      "expected": 9587,
+      "attempted": 9587,
+      "valid": 9587,
+      "correct": 3586,
+      "incorrect": 6001,
+      "anomalies": 0,
+      "accuracy": 0.374048
+    },
+    "multi": {
+      "expected": 147,
+      "attempted": 147,
+      "valid": 140,
+      "correct": 6,
+      "incorrect": 134,
+      "anomalies": 7,
+      "accuracy": 0.042857
+    }
+  },
+  "note": "BERT 只负责选择题；textbench_eval 中 262 道填空未提交，不计入本文件结论。"
+}

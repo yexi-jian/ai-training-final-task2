@@ -1,0 +1,26 @@
+{
+  "model_id": "mt5-base-zh-fill",
+  "model_version": "v1",
+  "run_id": "run01",
+  "test_file": "D:\\Desktop\\实训期末\\填空题一代模型及结果交付\\predictions\\Predictions_mt5-base-zh-fill_run01.json",
+  "config": {
+    "prompt_version": "fill_mt5_prompt_v1",
+    "decoding": "beam=4; max_input_len=1024; max_new_tokens=dynamic; repair_length=False",
+    "base_model": "D:\\Desktop\\实训期末\\填空题一代模型及结果交付\\models\\pretrained\\mt5-base-zh",
+    "model_dir": "D:\\Desktop\\实训期末\\填空题一代模型及结果交付\\models\\fill_baseline",
+    "test_input_len": 1024
+  },
+  "task2_metrics": {
+    "fill_em": 0.078603,
+    "fill_em_expected": 0.068702,
+    "fill_expected_all": 262,
+    "fill_valid": 229,
+    "fill_correct": 18,
+    "fill_bleu1": {
+      "macro": 0.15629447017990986,
+      "strict_macro": 0.13660852546259297,
+      "corpus": 0.0895879117148619,
+      "valid_questions": 229
+    }
+  }
+}

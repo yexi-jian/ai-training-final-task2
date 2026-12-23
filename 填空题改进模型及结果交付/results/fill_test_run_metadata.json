@@ -1,0 +1,25 @@
+{
+  "model_id": "mt5-base-zh-fill-plain",
+  "model_version": "improved-plain",
+  "run_id": "run01",
+  "test_file": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\Predictions_mt5-base-zh-fill-plain_run01.json",
+  "fill_predictions_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_predictions.jsonl",
+  "members": [
+    {
+      "name": "plain",
+      "kind": "plain",
+      "weight": 1.0,
+      "run_id": "plain",
+      "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\plain_lr5e5_s42",
+      "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_plain.jsonl"
+    }
+  ],
+  "dev_result_file": "E:\\中级实训\\填空题改进模型及结果交付\\results\\dev_plain.json",
+  "exploratory_ensemble": {
+    "configs": "E:\\中级实训\\填空题改进模型及结果交付\\configs\\final_config.json",
+    "test_file": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\Predictions_mt5-base-zh-fill-ensemble_run01.json",
+    "test_eval": "E:\\中级实训\\填空题改进模型及结果交付\\results\\test_fill_eval_ensemble.json",
+    "test_metrics": "E:\\中级实训\\填空题改进模型及结果交付\\results\\test_fill_metrics_ensemble.json"
+  },
+  "note": "Proposed improved model is the single plain-prompt model, selected on dev; the weighted ensemble was an exploratory ablation and is kept for reporting."
+}

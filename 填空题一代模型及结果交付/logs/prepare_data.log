@@ -1,0 +1,143 @@
+{
+  "source": {
+    "raw_dir": "D:\\Desktop\\ʵѵ��ĩ\\���԰�",
+    "mt5_dir": "D:\\Desktop\\ʵѵ��ĩ\\mT5΢������"
+  },
+  "deferred_review": {
+    "total": 5,
+    "by_split": {
+      "train": 1,
+      "test": 4
+    },
+    "by_question_type": {
+      "fill_blank": 5
+    }
+  },
+  "splits": {
+    "train": {
+      "raw_question_types": {
+        "single_choice": 9634,
+        "fill_blank": 237,
+        "multiple_choice": 129
+      },
+      "usable_question_types": {
+        "single_choice": 9634,
+        "fill_blank": 236,
+        "multiple_choice": 129
+      },
+      "usable_total": 9999,
+      "usable_fill": 236,
+      "deferred": 1,
+      "fill_by_subject": {
+        "��ѧ": 236
+      },
+      "fill_by_stage": {
+        "����": 96,
+        "����": 140
+      },
+      "fill_by_blank_count": {
+        "1": 234,
+        "2": 2
+      },
+      "fill_prompt_chars": {
+        "min": 201,
+        "max": 475,
+        "mean": 266.2
+      },
+      "fill_answer_chars": {
+        "min": 1,
+        "max": 50,
+        "mean": 4.82
+      }
+    },
+    "dev": {
+      "raw_question_types": {
+        "single_choice": 941,
+        "multiple_choice": 13,
+        "fill_blank": 46
+      },
+      "usable_question_types": {
+        "single_choice": 941,
+        "multiple_choice": 13,
+        "fill_blank": 46
+      },
+      "usable_total": 1000,
+      "usable_fill": 46,
+      "deferred": 0,
+      "fill_by_subject": {
+        "��ѧ": 46
+      },
+      "fill_by_stage": {
+        "����": 42,
+        "����": 4
+      },
+      "fill_by_blank_count": {
+        "1": 46
+      },
+      "fill_prompt_chars": {
+        "min": 210,
+        "max": 403,
+        "mean": 247.37
+      },
+      "fill_answer_chars": {
+        "min": 1,
+        "max": 32,
+        "mean": 5.02
+      }
+    },
+    "test": {
+      "raw_question_types": {
+        "single_choice": 9587,
+        "fill_blank": 266,
+        "multiple_choice": 147
+      },
+      "usable_question_types": {
+        "single_choice": 9587,
+        "fill_blank": 262,
+        "multiple_choice": 147
+      },
+      "usable_total": 9996,
+      "usable_fill": 262,
+      "deferred": 4,
+      "fill_by_subject": {
+        "��ѧ": 234,
+        "Ӣ��": 28
+      },
+      "fill_by_stage": {
+        "����": 127,
+        "����": 135
+      },
+      "fill_by_blank_count": {
+        "1": 229,
+        "2": 5,
+        "5": 1,
+        "10": 25,
+        "11": 1,
+        "20": 1
+      },
+      "fill_prompt_chars": {
+        "min": 203,
+        "max": 3315,
+        "mean": 401.59
+      },
+      "fill_answer_chars": {
+        "min": null,
+        "max": null,
+        "mean": null
+      }
+    }
+  },
+  "dapt_corpus": {
+    "rows": 9999,
+    "split": "train only"
+  },
+  "official_test": {
+    "total": 9996,
+    "ids": 9996,
+    "question_types": {
+      "single_choice": 9587,
+      "fill_blank": 262,
+      "multiple_choice": 147
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "model_id": "mt5-base-zh-fill-ensemble",
+  "model_version": "improved-ensemble",
+  "run_id": "run01",
+  "task2_metrics": {
+    "fill_em": 0.064655,
+    "fill_em_expected": 0.057252,
+    "fill_expected_all": 262,
+    "fill_valid": 232,
+    "fill_correct": 15,
+    "fill_bleu1": {
+      "macro": 0.1520680923344621,
+      "strict_macro": 0.13465571534960005,
+      "corpus": 0.11126193727530281,
+      "valid_questions": 232
+    }
+  },
+  "summary_core": {
+    "expected": 9996,
+    "attempted": 262,
+    "valid": 232,
+    "correct": 15,
+    "incorrect": 217,
+    "anomalies": 9764,
+    "coverage": 0.023209,
+    "accuracy": 0.064655,
+    "anomaly_by_reason": {
+      "not_attempted": 9734,
+      "invalid_format": 30
+    }
+  },
+  "by_subject": {
+    "数学": {
+      "expected": 3088,
+      "attempted": 234,
+      "valid": 232,
+      "correct": 15,
+      "incorrect": 217,
+      "anomalies": 2856,
+      "coverage": 0.07513,
+      "anomaly_rate": 0.92487,
+      "accuracy": 0.064655
+    },
+    "英语": {
+      "expected": 837,
+      "attempted": 28,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 837,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "历史": {
+      "expected": 2204,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 2204,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "道德与法治": {
+      "expected": 488,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 488,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "地理": {
+      "expected": 205,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 205,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "化学": {
+      "expected": 1486,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 1486,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "物理": {
+      "expected": 595,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 595,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    },
+    "生物": {
+      "expected": 1093,
+      "attempted": 0,
+      "valid": 0,
+      "correct": 0,
+      "incorrect": 0,
+      "anomalies": 1093,
+      "coverage": 0.0,
+      "anomaly_rate": 1.0,
+      "accuracy": null
+    }
+  },
+  "by_stage": {
+    "高中": {
+      "expected": 6262,
+      "attempted": 127,
+      "valid": 98,
+      "correct": 2,
+      "incorrect": 96,
+      "anomalies": 6164,
+      "coverage": 0.01565,
+      "anomaly_rate": 0.98435,
+      "accuracy": 0.020408
+    },
+    "初中": {
+      "expected": 3734,
+      "attempted": 135,
+      "valid": 134,
+      "correct": 13,
+      "incorrect": 121,
+      "anomalies": 3600,
+      "coverage": 0.035886,
+      "anomaly_rate": 0.964114,
+      "accuracy": 0.097015
+    }
+  }
+}

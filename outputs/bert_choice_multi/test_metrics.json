@@ -1,0 +1,10 @@
+{
+  "task": "multi",
+  "metric": "exact_match",
+  "accuracy": 0.04081632653061224,
+  "correct": 6,
+  "total": 147,
+  "threshold": 0.5,
+  "checkpoint": "outputs\\bert_choice_multi\\best.pt",
+  "test_file": "data\\choice\\multi_test.jsonl"
+}

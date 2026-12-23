@@ -1,0 +1,31 @@
+# Large local artifacts: model weights and raw data are not in this repository
+models/
+data/
+runs/
+report/
+shixunceshi/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+*.7z
+*.png
+*.jpg
+*.jpeg
+
+# Editor / local environment
+.vscode/
+.idea/
+*.log
+!outputs/**/*.log
+!outputs/**/*.tex
+!填空题一代模型及结果交付/logs/*.log
+!填空题改进模型及结果交付/logs/*.log

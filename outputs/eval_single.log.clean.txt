@@ -1,0 +1,34 @@
+python :
+所在位置 行:1 字符: 148
++ ... THONUTF8=1; python -u scripts\evaluate_choice.py --config configs\ber ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3288.57it/s]
+[transformers] BertForMultipleChoice LOAD REPORT from: bert-base-chinese
+Key                                        | Status     |
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |
+cls.predictions.bias                       | UNEXPECTED |
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |
+cls.predictions.transform.dense.bias       | UNEXPECTED |
+cls.predictions.transform.dense.weight     | UNEXPECTED |
+cls.seq_relationship.bias                  | UNEXPECTED |
+cls.seq_relationship.weight                | UNEXPECTED |
+classifier.weight                          | MISSING    |
+classifier.bias                            | MISSING    |
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstrea
+m task.
+{
+  "task": "single",
+  "metric": "accuracy",
+  "accuracy": 0.3740481902576406,
+  "correct": 3586,
+  "total": 9587,
+  "threshold": 0.5,
+  "checkpoint": "outputs\\bert_choice_single\\best.pt",
+  "test_file": "data\\choice\\single_test.jsonl"
+}

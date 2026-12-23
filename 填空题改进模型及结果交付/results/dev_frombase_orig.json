@@ -1,0 +1,30 @@
+{
+  "label": "frombase_orig",
+  "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\frombase_orig_lr5e5_s42",
+  "data_file": "E:\\中级实训\\填空题改进模型及结果交付\\data\\processed\\fill_dev.jsonl",
+  "repair_length": false,
+  "decoding": {
+    "max_input_len": 1024,
+    "batch_size": 8,
+    "num_beams": 4,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": null
+  },
+  "expected": 46,
+  "valid": 46,
+  "length_valid": 46,
+  "length_valid_rate": 1.0,
+  "correct": 4,
+  "accuracy_valid": 0.086957,
+  "accuracy_expected": 0.086957,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.21544455319546074,
+    "strict_macro": 0.21544455319546074,
+    "corpus": 0.17379705509449064,
+    "valid_questions": 46
+  },
+  "seconds": 10.27
+}

@@ -1,0 +1,26 @@
+{
+  "label": "baseline_repro",
+  "model_dir": "E:\\中级实训\\填空题一代模型及结果交付\\models\\fill_baseline",
+  "decoding": {
+    "max_input_len": 1024,
+    "batch_size": 8,
+    "num_beams": 4,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": null
+  },
+  "expected": 46,
+  "valid": 46,
+  "correct": 6,
+  "accuracy_valid": 0.130435,
+  "accuracy_expected": 0.130435,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.18220014232834558,
+    "strict_macro": 0.18220014232834558,
+    "corpus": 0.05718768474082237,
+    "valid_questions": 46
+  },
+  "seconds": 10.44
+}

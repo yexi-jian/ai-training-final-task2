@@ -1,0 +1,20 @@
+{
+  "label": "sc_k5_t07",
+  "model_dir": "E:\\中级实训\\填空题一代模型及结果交付\\models\\fill_baseline",
+  "num_samples": 5,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "seed": 42,
+  "expected": 46,
+  "valid": 46,
+  "correct": 3,
+  "accuracy_valid": 0.065217,
+  "accuracy_expected": 0.065217,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.17585792068115183,
+    "strict_macro": 0.17585792068115183,
+    "corpus": 0.13464862617722623,
+    "valid_questions": 46
+  }
+}

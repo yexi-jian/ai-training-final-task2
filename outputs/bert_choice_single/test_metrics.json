@@ -1,0 +1,10 @@
+{
+  "task": "single",
+  "metric": "accuracy",
+  "accuracy": 0.3740481902576406,
+  "correct": 3586,
+  "total": 9587,
+  "threshold": 0.5,
+  "checkpoint": "outputs\\bert_choice_single\\best.pt",
+  "test_file": "data\\choice\\single_test.jsonl"
+}

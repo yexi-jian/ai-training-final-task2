@@ -1,0 +1,20 @@
+{
+  "label": "sc_k9_t08",
+  "model_dir": "E:\\中级实训\\填空题一代模型及结果交付\\models\\fill_baseline",
+  "num_samples": 9,
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 42,
+  "expected": 46,
+  "valid": 46,
+  "correct": 6,
+  "accuracy_valid": 0.130435,
+  "accuracy_expected": 0.130435,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.22479596200047683,
+    "strict_macro": 0.22479596200047683,
+    "corpus": 0.10940469883356577,
+    "valid_questions": 46
+  }
+}

@@ -1,0 +1,351 @@
+model=Qwen2.5-7B-Instruct arch=causal expected=9996 done=0 todo=9996
+python :
+所在位置 行:1 字符: 148
++ ... THONUTF8=1; python -u scripts\run_qwen_textbench.py --model-dir model ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/339 [00:01<07:07,  1.26s/it]
+Loading weights:   1%|          | 2/339 [00:02<07:24,  1.32s/it]
+Loading weights:   1%|          | 4/339 [00:03<03:25,  1.63it/s]
+Loading weights:   1%|▏         | 5/339 [00:03<02:39,  2.09it/s]
+Loading weights:   2%|▏         | 6/339 [00:03<02:07,  2.60it/s]
+Loading weights:   5%|▍         | 16/339 [00:03<00:29, 10.94it/s]
+Loading weights:   5%|▌         | 18/339 [00:03<00:34,  9.43it/s]
+Loading weights:   8%|▊         | 28/339 [00:04<00:18, 16.84it/s]
+Loading weights:   9%|▉         | 31/339 [00:04<00:21, 14.32it/s]
+Loading weights:  12%|█▏        | 40/339 [00:04<00:14, 20.12it/s]
+Loading weights:  13%|█▎        | 43/339 [00:05<00:17, 16.69it/s]
+Loading weights:  15%|█▌        | 52/339 [00:05<00:13, 21.66it/s]
+Loading weights:  16%|█▌        | 55/339 [00:05<00:16, 17.27it/s]
+Loading weights:  19%|█▉        | 64/339 [00:05<00:12, 22.04it/s]
+Loading weights:  20%|█▉        | 67/339 [00:06<00:15, 17.38it/s]
+Loading weights:  22%|██▏       | 76/339 [00:06<00:12, 21.87it/s]
+Loading weights:  23%|██▎       | 79/339 [00:06<00:15, 16.90it/s]
+Loading weights:  26%|██▌       | 88/339 [00:07<00:12, 20.23it/s]
+Loading weights:  27%|██▋       | 91/339 [00:07<00:15, 16.00it/s]
+Loading weights:  29%|██▉       | 100/339 [00:07<00:11, 19.98it/s]
+Loading weights:  30%|███       | 103/339 [00:08<00:14, 15.76it/s]
+Loading weights:  33%|███▎      | 112/339 [00:08<00:11, 19.62it/s]
+Loading weights:  34%|███▍      | 115/339 [00:09<00:14, 15.09it/s]
+Loading weights:  37%|███▋      | 124/339 [00:09<00:11, 18.39it/s]
+Loading weights:  37%|███▋      | 126/339 [00:09<00:15, 13.36it/s]
+Loading weights:  40%|████      | 136/339 [00:10<00:11, 18.22it/s]
+Loading weights:  41%|████      | 139/339 [00:10<00:14, 14.15it/s]
+Loading weights:  43%|████▎     | 146/339 [00:10<00:09, 19.59it/s]
+Loading weights:  44%|████▍     | 150/339 [00:11<00:14, 12.83it/s]
+Loading weights:  46%|████▌     | 156/339 [00:11<00:10, 17.16it/s]
+Loading weights:  47%|████▋     | 160/339 [00:11<00:10, 17.02it/s]
+Loading weights:  48%|████▊     | 163/339 [00:12<00:13, 12.80it/s]
+Loading weights:  50%|████▉     | 168/339 [00:12<00:10, 16.82it/s]
+Loading weights:  51%|█████     | 172/339 [00:12<00:10, 16.22it/s]
+Loading weights:  52%|█████▏    | 175/339 [00:13<00:13, 12.23it/s]
+Loading weights:  53%|█████▎    | 180/339 [00:13<00:09, 16.57it/s]
+Loading weights:  54%|█████▍    | 184/339 [00:13<00:09, 16.66it/s]
+Loading weights:  55%|█████▌    | 187/339 [00:13<00:12, 12.09it/s]
+Loading weights:  57%|█████▋    | 192/339 [00:13<00:08, 16.56it/s]
+Loading weights:  58%|█████▊    | 196/339 [00:14<00:08, 16.32it/s]
+Loading weights:  59%|█████▊    | 199/339 [00:14<00:12, 11.49it/s]
+Loading weights:  60%|██████    | 204/339 [00:14<00:08, 15.60it/s]
+Loading weights:  61%|██████▏   | 208/339 [00:15<00:08, 14.91it/s]
+Loading weights:  62%|██████▏   | 211/339 [00:15<00:11, 10.98it/s]
+Loading weights:  64%|██████▎   | 216/339 [00:15<00:08, 14.88it/s]
+Loading weights:  65%|██████▍   | 220/339 [00:16<00:08, 14.38it/s]
+Loading weights:  66%|██████▌   | 223/339 [00:16<00:12,  9.27it/s]
+Loading weights:  67%|██████▋   | 226/339 [00:16<00:10, 10.99it/s]
+Loading weights:  67%|██████▋   | 228/339 [00:17<00:09, 11.62it/s]
+Loading weights:  68%|██████▊   | 232/339 [00:17<00:08, 12.80it/s]
+Loading weights:  69%|██████▉   | 234/339 [00:17<00:11,  8.85it/s]
+Loading weights:  71%|███████   | 240/339 [00:17<00:06, 14.48it/s]
+Loading weights:  72%|███████▏  | 244/339 [00:18<00:06, 14.58it/s]
+Loading weights:  73%|███████▎  | 247/339 [00:18<00:08, 10.56it/s]
+Loading weights:  74%|███████▍  | 252/339 [00:18<00:05, 14.64it/s]
+Loading weights:  76%|███████▌  | 256/339 [00:19<00:05, 14.53it/s]
+Loading weights:  76%|███████▋  | 259/339 [00:19<00:07, 10.68it/s]
+Loading weights:  78%|███████▊  | 264/339 [00:19<00:05, 14.52it/s]
+Loading weights:  79%|███████▉  | 268/339 [00:19<00:04, 14.28it/s]
+Loading weights:  80%|███████▉  | 271/339 [00:20<00:05, 11.34it/s]
+Loading weights:  82%|████████▏ | 278/339 [00:20<00:03, 17.91it/s]
+Loading weights:  83%|████████▎ | 282/339 [00:21<00:05, 10.89it/s]
+Loading weights:  86%|████████▌ | 290/339 [00:21<00:02, 17.26it/s]
+Loading weights:  87%|████████▋ | 294/339 [00:22<00:04, 11.18it/s]
+Loading weights:  88%|████████▊ | 300/339 [00:22<00:02, 15.21it/s]
+Loading weights:  90%|████████▉ | 304/339 [00:22<00:02, 14.94it/s]
+Loading weights:  91%|█████████ | 307/339 [00:23<00:02, 11.09it/s]
+Loading weights:  92%|█████████▏| 312/339 [00:23<00:01, 14.77it/s]
+Loading weights:  93%|█████████▎| 316/339 [00:23<00:01, 14.58it/s]
+Loading weights:  94%|█████████▍| 319/339 [00:24<00:01, 10.49it/s]
+Loading weights:  96%|█████████▌| 324/339 [00:24<00:01, 14.46it/s]
+Loading weights:  97%|█████████▋| 328/339 [00:24<00:00, 14.92it/s]
+Loading weights:  98%|█████████▊| 331/339 [00:24<00:00, 11.23it/s]
+Loading weights:  99%|█████████▉| 336/339 [00:25<00:00, 15.45it/s]
+Loading weights: 100%|██████████| 339/339 [00:25<00:00, 13.55it/s]
+loaded on cuda:0, dtype=torch.bfloat16
+[64/9996] last=t_a8c700b2501566914db8c6b1 elapsed=36s avg=0.57s
+[128/9996] last=t_1021f45b0659a863a601dc47 elapsed=63s avg=0.49s
+[192/9996] last=t_c94471e55939a21d4f7e7758 elapsed=117s avg=0.61s
+[256/9996] last=t_e09d6205cf49223a2013a117 elapsed=163s avg=0.64s
+[320/9996] last=t_983d74573a53271d6e1fc6c8 elapsed=190s avg=0.59s
+[384/9996] last=t_f0e448396bf5fe1635346928 elapsed=247s avg=0.64s
+[448/9996] last=t_35fcc9d0b07ac3a35eba9980 elapsed=289s avg=0.65s
+[512/9996] last=t_0cbf508ea1a68937fb45d26b elapsed=315s avg=0.61s
+[576/9996] last=t_6e39c50616c8b2fa605a5f20 elapsed=361s avg=0.63s
+[640/9996] last=t_99cbf95cb5542e15e7677fc6 elapsed=415s avg=0.65s
+[704/9996] last=t_474c74067a8f56851b842d8b elapsed=505s avg=0.72s
+[768/9996] last=t_f2e8211ea2eb937d4fc289a0 elapsed=555s avg=0.72s
+[832/9996] last=t_9f6610684e5a86a6e928c934 elapsed=614s avg=0.74s
+[896/9996] last=t_f09006b67a91511699dc74eb elapsed=645s avg=0.72s
+[960/9996] last=t_25cb0ec51aa4c9103534f0e9 elapsed=683s avg=0.71s
+[1024/9996] last=t_41703ce1b512b67b8b96b070 elapsed=730s avg=0.71s
+[1088/9996] last=t_de6ea9ec140630232a3b747b elapsed=773s avg=0.71s
+[1152/9996] last=t_4648ffa0b764e9e2a92f7a78 elapsed=798s avg=0.69s
+[1216/9996] last=t_791d4f5d90f8b5ef369c09d3 elapsed=829s avg=0.68s
+[1280/9996] last=t_6a82c14750c41bb81b48502b elapsed=906s avg=0.71s
+[1344/9996] last=t_273504daffd265f106e6a0a9 elapsed=983s avg=0.73s
+[1408/9996] last=t_a0bedd59a467a954d4b7e10d elapsed=1013s avg=0.72s
+[1472/9996] last=t_1185a8ad83e3bed0a01ae1f4 elapsed=1077s avg=0.73s
+[1536/9996] last=t_19ea0cf244f59c46ec7b6bdd elapsed=1126s avg=0.73s
+[1600/9996] last=t_3b009d58e6d94bd67d809616 elapsed=1212s avg=0.76s
+[1664/9996] last=t_4b317e7e881f5acb41dafae7 elapsed=1270s avg=0.76s
+[1728/9996] last=t_f6a02604b79708a2eaab9e91 elapsed=1331s avg=0.77s
+[1792/9996] last=t_22e00a5f25d2da9a3e526bcb elapsed=1401s avg=0.78s
+[1856/9996] last=t_2fd6399a56612a0cf45ea448 elapsed=1424s avg=0.77s
+[1920/9996] last=t_88f3408b8896305de2d77d8a elapsed=1452s avg=0.76s
+[1984/9996] last=t_a8341282c214a3eb37db5803 elapsed=1473s avg=0.74s
+[2048/9996] last=t_7b7b14e4b6905e293ad8739a elapsed=1508s avg=0.74s
+[2112/9996] last=t_afd4391b4f4d199d99c64adf elapsed=1535s avg=0.73s
+[2176/9996] last=t_4b68a2332a46e94a1e544dfc elapsed=1601s avg=0.74s
+[2240/9996] last=t_4d653d65a68b6c61b50a5639 elapsed=1634s avg=0.73s
+[2304/9996] last=t_1c2614689ce47a25b36a2b33 elapsed=1671s avg=0.73s
+[2368/9996] last=t_aea7453563424fe8488cdc4f elapsed=1695s avg=0.72s
+[2432/9996] last=t_62af6f72c254e7c0a97d8e48 elapsed=1772s avg=0.73s
+[2496/9996] last=t_a5acbb91343da26d38f6d656 elapsed=1798s avg=0.72s
+[2560/9996] last=t_cf4988a402101325666bbfb6 elapsed=1847s avg=0.72s
+[2624/9996] last=t_43da2a352ea0d9b9d07fb29e elapsed=1920s avg=0.73s
+[2688/9996] last=t_5d8810a4b57d24d150c9b8da elapsed=1985s avg=0.74s
+[2752/9996] last=t_478a3fb9ef6847a454e9a4ec elapsed=2035s avg=0.74s
+[2816/9996] last=t_2f89e71646a454f3fc1437a0 elapsed=2102s avg=0.75s
+[2880/9996] last=t_3523c4c5560ef7cc504f2808 elapsed=2166s avg=0.75s
+[2944/9996] last=t_b5cf994ce1fd51232800da93 elapsed=2191s avg=0.74s
+[3008/9996] last=t_4a2cfdb69d215bcbf106edd6 elapsed=2212s avg=0.74s
+[3072/9996] last=t_ffbbcc6745844b8ba6474651 elapsed=2237s avg=0.73s
+[3136/9996] last=t_45c5b06b827a1e689c5fd89a elapsed=2267s avg=0.72s
+[3200/9996] last=t_dd11d01d4b83c8bd1a3e913d elapsed=2332s avg=0.73s
+[3264/9996] last=t_6d7ef8191d1fac3a4c617979 elapsed=2427s avg=0.74s
+[3328/9996] last=t_cf3dde2eea4c0c596734c9f9 elapsed=2486s avg=0.75s
+[3392/9996] last=t_f71fd347730d7a1f6c8f93b9 elapsed=2545s avg=0.75s
+[3456/9996] last=t_4d970bcb646381590a54fc7a elapsed=2616s avg=0.76s
+[3520/9996] last=t_c58f2d4b2814186baecc9196 elapsed=2665s avg=0.76s
+[3584/9996] last=t_47770d8a598b9190d74d04b4 elapsed=2729s avg=0.76s
+[3648/9996] last=t_6e0c7262639d4f01e899c243 elapsed=2792s avg=0.77s
+[3712/9996] last=t_589bef4772beb85362ed8015 elapsed=2857s avg=0.77s
+[3776/9996] last=t_0e7b796a8309d76798bf44e1 elapsed=2902s avg=0.77s
+[3840/9996] last=t_d4875a5d0ee859426d503d97 elapsed=2927s avg=0.76s
+[3904/9996] last=t_b1024ab163ae0ac35dd798fa elapsed=2998s avg=0.77s
+[3968/9996] last=t_6cf57e5e7c4febbb7e8734c7 elapsed=3050s avg=0.77s
+[4032/9996] last=t_1f1497949465fd549b6c31c8 elapsed=3143s avg=0.78s
+[4096/9996] last=t_d4b3148b7cde4d22f3906f2b elapsed=3175s avg=0.78s
+[4160/9996] last=t_4fc91f2081a01a95500ab207 elapsed=3207s avg=0.77s
+[4224/9996] last=t_e14c39d0207fc4af163381ae elapsed=3248s avg=0.77s
+[4288/9996] last=t_8fddc8fb7ba6355d767bc6bc elapsed=3297s avg=0.77s
+[4352/9996] last=t_183ee261b65c54b7f14e6f98 elapsed=3328s avg=0.76s
+[4416/9996] last=t_eb5527339b5959e6ff422249 elapsed=3386s avg=0.77s
+[4480/9996] last=t_8925c019d13953d0c1b04b4b elapsed=3435s avg=0.77s
+[4544/9996] last=t_3a17e3d345fdc725ea6479be elapsed=3494s avg=0.77s
+[4608/9996] last=t_873527eae6fc6bf3604bb28c elapsed=3521s avg=0.76s
+[4672/9996] last=t_a6493d2dbcfb197129319955 elapsed=3565s avg=0.76s
+[4736/9996] last=t_5a47a113c943704227cdeb1b elapsed=3589s avg=0.76s
+[4800/9996] last=t_7dc8226c0dd02ad2f89410b4 elapsed=3622s avg=0.75s
+[4864/9996] last=t_370d08b02a5801d638a901a4 elapsed=3709s avg=0.76s
+[4928/9996] last=t_639506b4f9a5e4f42825873c elapsed=3741s avg=0.76s
+[4992/9996] last=t_bd9adf44bcc514bba9afd0fe elapsed=3843s avg=0.77s
+[5056/9996] last=t_aad1d8e7ea02da4508bbc4a5 elapsed=3897s avg=0.77s
+[5120/9996] last=t_a451fc95698692417fce373f elapsed=3996s avg=0.78s
+[5184/9996] last=t_928e9f4da1d8de585cf23ee0 elapsed=4054s avg=0.78s
+[5248/9996] last=t_8fa8dcae4cb47854e8d530c1 elapsed=4095s avg=0.78s
+[5312/9996] last=t_1dadd04fdb5693e1e6a52fa0 elapsed=4157s avg=0.78s
+[5376/9996] last=t_f5760ee54cbe92ca0d6b4808 elapsed=4228s avg=0.79s
+[5440/9996] last=t_df7cf52b1b3e6bc06264ea15 elapsed=4304s avg=0.79s
+[5504/9996] last=t_da936c1aadca7fb9367a7113 elapsed=4412s avg=0.80s
+[5568/9996] last=t_0410bced78490259ed36ab31 elapsed=4443s avg=0.80s
+[5632/9996] last=t_5f9c55e314d938e3ea0bba52 elapsed=4478s avg=0.80s
+[5696/9996] last=t_ad4d68dea3326eb78c6f9988 elapsed=4537s avg=0.80s
+[5760/9996] last=t_ecffd8a5d597d93f57fbaf54 elapsed=4558s avg=0.79s
+[5824/9996] last=t_1df476edd84f3924e4f70575 elapsed=4593s avg=0.79s
+[5888/9996] last=t_f588a470ca3539ffc8d80036 elapsed=4631s avg=0.79s
+[5952/9996] last=t_946d30163420426b4f9e0bc1 elapsed=4687s avg=0.79s
+[6016/9996] last=t_22bc468530e4a90268179213 elapsed=4709s avg=0.78s
+[6080/9996] last=t_7fe99d28486ce6500a553085 elapsed=4761s avg=0.78s
+[6144/9996] last=t_3aa8ce02eb88becb6918a4cc elapsed=4793s avg=0.78s
+[6208/9996] last=t_b9ebb1b633d1e28f47e1bb08 elapsed=4845s avg=0.78s
+[6272/9996] last=t_3b05871901226056515e43c0 elapsed=4887s avg=0.78s
+[6336/9996] last=t_34946699d5c0d34eacdabf92 elapsed=4921s avg=0.78s
+[6400/9996] last=t_b0d3e39c965b2d620e9c7312 elapsed=4955s avg=0.77s
+[6464/9996] last=t_c89c411459765ab3552e4866 elapsed=5002s avg=0.77s
+[6528/9996] last=t_3012060090c01c316bf07aec elapsed=5024s avg=0.77s
+[6592/9996] last=t_775fcff810e621a1d9e8daec elapsed=5080s avg=0.77s
+[6656/9996] last=t_f751c5e60e2afc13a3eceb95 elapsed=5130s avg=0.77s
+[6720/9996] last=t_2d5133f31153883e8f54ebb3 elapsed=5171s avg=0.77s
+[6784/9996] last=t_3d0b7a5cadd3393cb07b22ed elapsed=5229s avg=0.77s
+[6848/9996] last=t_6a15a2883cd61ea8743a6d49 elapsed=5273s avg=0.77s
+[6912/9996] last=t_3292940bc6e5ca2fef0a5b87 elapsed=5355s avg=0.77s
+[6976/9996] last=t_406661d4a3f829d549eb54e0 elapsed=5381s avg=0.77s
+[7040/9996] last=t_2268d6731094ba96fe50e86d elapsed=5446s avg=0.77s
+[7104/9996] last=t_82f47cdd0926194b055605be elapsed=5536s avg=0.78s
+[7168/9996] last=t_cbfd97a959626f88b7ec508c elapsed=5572s avg=0.78s
+[7232/9996] last=t_b6f6e66a7436be195b15b8ad elapsed=5618s avg=0.78s
+[7296/9996] last=t_b874f3ee940a510359de2181 elapsed=5640s avg=0.77s
+[7360/9996] last=t_3b8fcc58f186f92cd08b00a1 elapsed=5757s avg=0.78s
+[7424/9996] last=t_94e37f0769eab819239a5018 elapsed=5925s avg=0.80s
+[7488/9996] last=t_711cd5bbb16dc46004892fe0 elapsed=5983s avg=0.80s
+[7552/9996] last=t_1367e5740433bc9e90404386 elapsed=6005s avg=0.80s
+[7616/9996] last=t_ba9578cd1ed3b4089ff3c300 elapsed=6083s avg=0.80s
+[7680/9996] last=t_022b0110788ad30a3c506cd6 elapsed=6125s avg=0.80s
+[7744/9996] last=t_25475d259bc47018c0c31c05 elapsed=6160s avg=0.80s
+[7808/9996] last=t_41ea46572ae908e3fc68f3f7 elapsed=6232s avg=0.80s
+[7872/9996] last=t_744e4b660e4b2d9642ab1ad1 elapsed=6310s avg=0.80s
+[7936/9996] last=t_4dbbc1f7e8129f10fb41b7d9 elapsed=6379s avg=0.80s
+[8000/9996] last=t_e4f2b21680a3c0085af0dbbc elapsed=6452s avg=0.81s
+[8064/9996] last=t_ee1e0cd27d5a3bd5e56f568f elapsed=6523s avg=0.81s
+[8128/9996] last=t_02837dbc481023b50271589f elapsed=6598s avg=0.81s
+[8192/9996] last=t_6806870891ff169b2e477ce9 elapsed=6637s avg=0.81s
+[8256/9996] last=t_7e108d36c64824aa58805a17 elapsed=6743s avg=0.82s
+[8320/9996] last=t_761e3a948918e52e721ee278 elapsed=6821s avg=0.82s
+[8384/9996] last=t_85c9ff5d947c01943798d475 elapsed=6898s avg=0.82s
+[8448/9996] last=t_2b1e481b7d3a4f20f517eb0d elapsed=6976s avg=0.83s
+[8512/9996] last=t_fefd40061fc9eb004e113cae elapsed=7019s avg=0.82s
+[8576/9996] last=t_d0a871592baa1d2c67434dec elapsed=7086s avg=0.83s
+[8640/9996] last=t_2e27682d8679ad12e82f0efe elapsed=7156s avg=0.83s
+[8704/9996] last=t_2820f626a9b19380c0267aee elapsed=7212s avg=0.83s
+[8768/9996] last=t_b49693e0847a3a2c8ebbe642 elapsed=7286s avg=0.83s
+[8832/9996] last=t_135fdd05d08086f6b6f8b878 elapsed=7343s avg=0.83s
+[8896/9996] last=t_2ea1806b322abb29fe079d58 elapsed=7384s avg=0.83s
+[8960/9996] last=t_57e0585dd18e6c2bd0299ef3 elapsed=7443s avg=0.83s
+[9024/9996] last=t_fbc710fe2cafed16aa95d592 elapsed=7560s avg=0.84s
+[9088/9996] last=t_a534323d8d33b578f1fc41e4 elapsed=7634s avg=0.84s
+[9152/9996] last=t_f4d191ab5cb1aa496c1500f0 elapsed=7702s avg=0.84s
+[9216/9996] last=t_1110756d734a1b982bf6e9cf elapsed=7762s avg=0.84s
+[9280/9996] last=t_2c4dea28920626bea7513fc2 elapsed=7849s avg=0.85s
+[9344/9996] last=t_9973c879446fa481f23804a5 elapsed=7938s avg=0.85s
+[9408/9996] last=t_751b6a5a4f76d6d4d3c143ba elapsed=7993s avg=0.85s
+[9472/9996] last=t_46eb2c8d972e03e4dbefdc1e elapsed=8049s avg=0.85s
+[9536/9996] last=t_f024636b82702a6e97bec6c9 elapsed=8123s avg=0.85s
+[9600/9996] last=t_f15bbfd0f9a978a699a7a738 elapsed=8171s avg=0.85s
+[9664/9996] last=t_bc9f647f3d5f3521135aa003 elapsed=8210s avg=0.85s
+[9728/9996] last=t_3fd48b22bdfeef34378f11da elapsed=8268s avg=0.85s
+[9792/9996] last=t_16145dcf3d60a0a4151c3ded elapsed=8307s avg=0.85s
+[9856/9996] last=t_91729b6632ca4a1a1ab92903 elapsed=8369s avg=0.85s
+[9920/9996] last=t_74e1130717fad00ce14d44d7 elapsed=8424s avg=0.85s
+[9984/9996] last=t_1bc42f5967d9b1f2482b7eee elapsed=8476s avg=0.85s
+[9996/9996] last=t_859bd9822a76d8950ff544bc elapsed=8480s avg=0.85s
+written results\Predictions_Qwen2.5-7B-Instruct_test.json
+{
+  "expected": 9996,
+  "attempted": 9996,
+  "valid": 9970,
+  "correct": 7214,
+  "incorrect": 2756,
+  "anomalies": 26,
+  "coverage": 0.997399,
+  "anomaly_rate": 0.002601,
+  "accuracy": 0.723571,
+  "macro_by_type": 0.418892,
+  "by_type": {
+    "single_choice": {
+      "expected": 9587,
+      "attempted": 9587,
+      "valid": 9569,
+      "correct": 7103,
+      "incorrect": 2466,
+      "anomalies": 18,
+      "accuracy": 0.742293
+    },
+    "multiple_choice": {
+      "expected": 147,
+      "attempted": 147,
+      "valid": 147,
+      "correct": 27,
+      "incorrect": 120,
+      "anomalies": 0,
+      "accuracy": 0.183673
+    },
+    "fill_blank": {
+      "expected": 262,
+      "attempted": 262,
+      "valid": 254,
+      "correct": 84,
+      "incorrect": 170,
+      "anomalies": 8,
+      "accuracy": 0.330709
+    }
+  },
+  "anomaly_by_reason": {
+    "invalid_format": 2,
+    "parse_error": 24
+  },
+  "by_stage": {
+    "初中": {
+      "expected": 3734,
+      "valid": 3730,
+      "correct": 2946,
+      "accuracy": 0.789812
+    },
+    "高中": {
+      "expected": 6262,
+      "valid": 6240,
+      "correct": 4268,
+      "accuracy": 0.683974
+    }
+  },
+  "by_subject": {
+    "化学": {
+      "expected": 1486,
+      "valid": 1486,
+      "correct": 1059,
+      "accuracy": 0.712651
+    },
+    "历史": {
+      "expected": 2204,
+      "valid": 2204,
+      "correct": 1957,
+      "accuracy": 0.887931
+    },
+    "地理": {
+      "expected": 205,
+      "valid": 205,
+      "correct": 186,
+      "accuracy": 0.907317
+    },
+    "数学": {
+      "expected": 3088,
+      "valid": 3083,
+      "correct": 1585,
+      "accuracy": 0.51411
+    },
+    "物理": {
+      "expected": 595,
+      "valid": 594,
+      "correct": 446,
+      "accuracy": 0.750842
+    },
+    "生物": {
+      "expected": 1093,
+      "valid": 1092,
+      "correct": 843,
+      "accuracy": 0.771978
+    },
+    "英语": {
+      "expected": 837,
+      "valid": 818,
+      "correct": 672,
+      "accuracy": 0.821516
+    },
+    "道德与法治": {
+      "expected": 488,
+      "valid": 488,
+      "correct": 466,
+      "accuracy": 0.954918
+    }
+  }
+}

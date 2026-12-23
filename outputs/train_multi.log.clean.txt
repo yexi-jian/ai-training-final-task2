@@ -1,0 +1,56 @@
+python :
+所在位置 行:1 字符: 148
++ ... THONUTF8=1; python scripts\train_choice.py --config configs\bert_mult ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 14899.97it/s]
+[transformers] BertForMultipleChoice LOAD REPORT from: bert-base-chinese
+Key                                        | Status     |
+-------------------------------------------+------------+-
+cls.seq_relationship.weight                | UNEXPECTED |
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |
+cls.predictions.transform.dense.bias       | UNEXPECTED |
+cls.predictions.bias                       | UNEXPECTED |
+cls.seq_relationship.bias                  | UNEXPECTED |
+cls.predictions.transform.dense.weight     | UNEXPECTED |
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |
+classifier.weight                          | MISSING    |
+classifier.bias                            | MISSING    |
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstrea
+m task.
+task=multi device=cuda train=129 dev=13 model=bert-base-chinese max_options=5
+epoch 1/15 step 20/33 loss=0.6799
+epoch 1/15 dev_acc=0.0000
+epoch 2/15 step 20/33 loss=0.6719
+epoch 2/15 dev_acc=0.0000
+epoch 3/15 step 20/33 loss=0.6613
+epoch 3/15 dev_acc=0.0769
+epoch 4/15 step 20/33 loss=0.6143
+epoch 4/15 dev_acc=0.0000
+epoch 5/15 step 20/33 loss=0.5709
+epoch 5/15 dev_acc=0.0000
+epoch 6/15 step 20/33 loss=0.4239
+epoch 6/15 dev_acc=0.0769
+epoch 7/15 step 20/33 loss=0.3790
+epoch 7/15 dev_acc=0.0769
+epoch 8/15 step 20/33 loss=0.3371
+epoch 8/15 dev_acc=0.0769
+epoch 9/15 step 20/33 loss=0.2660
+epoch 9/15 dev_acc=0.1538
+epoch 10/15 step 20/33 loss=0.1937
+epoch 10/15 dev_acc=0.1538
+epoch 11/15 step 20/33 loss=0.2197
+epoch 11/15 dev_acc=0.0769
+epoch 12/15 step 20/33 loss=0.0706
+epoch 12/15 dev_acc=0.1538
+epoch 13/15 step 20/33 loss=0.0789
+epoch 13/15 dev_acc=0.0769
+epoch 14/15 step 20/33 loss=0.0318
+epoch 14/15 dev_acc=0.1538
+epoch 15/15 step 20/33 loss=0.0299
+epoch 15/15 dev_acc=0.0769
+完成，最佳 dev_acc=0.1538，输出：outputs\bert_choice_multi

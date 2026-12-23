@@ -1,0 +1,90 @@
+{
+  "task": "multi",
+  "model": "bert-base-chinese",
+  "seed": 42,
+  "epochs": 15,
+  "batch_size": 4,
+  "learning_rate": 5e-05,
+  "max_length": 256,
+  "max_options": 5,
+  "threshold": 0.5,
+  "best_dev_accuracy": 0.15384615384615385,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.672722522056464,
+      "dev_accuracy": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6714680610281049,
+      "dev_accuracy": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6608958587501989,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6219904368573969,
+      "dev_accuracy": 0.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5365777693011544,
+      "dev_accuracy": 0.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4590106760010575,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.38792035751270526,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.28498136737581453,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.23037104641623568,
+      "dev_accuracy": 0.15384615384615385
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.16629019763433572,
+      "dev_accuracy": 0.15384615384615385
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.1887378050155486,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0927758977931896,
+      "dev_accuracy": 0.15384615384615385
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.11778432633868899,
+      "dev_accuracy": 0.07692307692307693
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.09511552526347453,
+      "dev_accuracy": 0.15384615384615385
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.04374672934257736,
+      "dev_accuracy": 0.07692307692307693
+    }
+  ],
+  "elapsed_seconds": 302.2
+}

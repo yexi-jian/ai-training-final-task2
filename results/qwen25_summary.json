@@ -1,0 +1,113 @@
+{
+  "model_id": "Qwen2.5-7B-Instruct",
+  "run_id": "run-01",
+  "summary": {
+    "expected": 9996,
+    "attempted": 9996,
+    "valid": 9970,
+    "correct": 7214,
+    "incorrect": 2756,
+    "anomalies": 26,
+    "coverage": 0.997399,
+    "anomaly_rate": 0.002601,
+    "accuracy": 0.723571,
+    "macro_by_type": 0.418892,
+    "by_type": {
+      "single_choice": {
+        "expected": 9587,
+        "attempted": 9587,
+        "valid": 9569,
+        "correct": 7103,
+        "incorrect": 2466,
+        "anomalies": 18,
+        "accuracy": 0.742293
+      },
+      "multiple_choice": {
+        "expected": 147,
+        "attempted": 147,
+        "valid": 147,
+        "correct": 27,
+        "incorrect": 120,
+        "anomalies": 0,
+        "accuracy": 0.183673
+      },
+      "fill_blank": {
+        "expected": 262,
+        "attempted": 262,
+        "valid": 254,
+        "correct": 84,
+        "incorrect": 170,
+        "anomalies": 8,
+        "accuracy": 0.330709
+      }
+    },
+    "anomaly_by_reason": {
+      "invalid_format": 2,
+      "parse_error": 24
+    },
+    "by_stage": {
+      "初中": {
+        "expected": 3734,
+        "valid": 3730,
+        "correct": 2946,
+        "accuracy": 0.789812
+      },
+      "高中": {
+        "expected": 6262,
+        "valid": 6240,
+        "correct": 4268,
+        "accuracy": 0.683974
+      }
+    },
+    "by_subject": {
+      "化学": {
+        "expected": 1486,
+        "valid": 1486,
+        "correct": 1059,
+        "accuracy": 0.712651
+      },
+      "历史": {
+        "expected": 2204,
+        "valid": 2204,
+        "correct": 1957,
+        "accuracy": 0.887931
+      },
+      "地理": {
+        "expected": 205,
+        "valid": 205,
+        "correct": 186,
+        "accuracy": 0.907317
+      },
+      "数学": {
+        "expected": 3088,
+        "valid": 3083,
+        "correct": 1585,
+        "accuracy": 0.51411
+      },
+      "物理": {
+        "expected": 595,
+        "valid": 594,
+        "correct": 446,
+        "accuracy": 0.750842
+      },
+      "生物": {
+        "expected": 1093,
+        "valid": 1092,
+        "correct": 843,
+        "accuracy": 0.771978
+      },
+      "英语": {
+        "expected": 837,
+        "valid": 818,
+        "correct": 672,
+        "accuracy": 0.821516
+      },
+      "道德与法治": {
+        "expected": 488,
+        "valid": 488,
+        "correct": 466,
+        "accuracy": 0.954918
+      }
+    }
+  }
+}

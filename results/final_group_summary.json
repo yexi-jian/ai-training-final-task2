@@ -1,0 +1,123 @@
+{
+  "sources": {
+    "source_choice": "BERT baseline: outputs/bert_choice_single, outputs/bert_choice_multi",
+    "source_fill": "填空题改进模型及结果交付/predictions/Predictions_mt5-base-zh-fill-plain_run01.json",
+    "fill_model": "mT5-base-zh + plain answer prompt (final improved)",
+    "choice_model": "bert-base-chinese baseline",
+    "scoring": "shixunceshi/textbench_eval.py",
+    "choice_anomalies": "BERT multi 7 条空预测记为 invalid_format",
+    "fill_anomalies": "plain 模型 33 条 parse_error"
+  },
+  "missing_choice": 0,
+  "missing_fill": 0,
+  "summary": {
+    "expected": 9996,
+    "attempted": 9996,
+    "valid": 9956,
+    "correct": 3614,
+    "incorrect": 6342,
+    "anomalies": 40,
+    "coverage": 0.995998,
+    "anomaly_rate": 0.004002,
+    "accuracy": 0.362997,
+    "macro_by_type": 0.170992,
+    "by_type": {
+      "single_choice": {
+        "expected": 9587,
+        "attempted": 9587,
+        "valid": 9587,
+        "correct": 3586,
+        "incorrect": 6001,
+        "anomalies": 0,
+        "accuracy": 0.374048
+      },
+      "multiple_choice": {
+        "expected": 147,
+        "attempted": 147,
+        "valid": 140,
+        "correct": 6,
+        "incorrect": 134,
+        "anomalies": 7,
+        "accuracy": 0.042857
+      },
+      "fill_blank": {
+        "expected": 262,
+        "attempted": 262,
+        "valid": 229,
+        "correct": 22,
+        "incorrect": 207,
+        "anomalies": 33,
+        "accuracy": 0.09607
+      }
+    },
+    "anomaly_by_reason": {
+      "parse_error": 33,
+      "invalid_format": 7
+    },
+    "by_stage": {
+      "初中": {
+        "expected": 3734,
+        "valid": 3733,
+        "correct": 1337,
+        "accuracy": 0.358157
+      },
+      "高中": {
+        "expected": 6262,
+        "valid": 6223,
+        "correct": 2277,
+        "accuracy": 0.365901
+      }
+    },
+    "by_subject": {
+      "化学": {
+        "expected": 1486,
+        "valid": 1485,
+        "correct": 461,
+        "accuracy": 0.310438
+      },
+      "历史": {
+        "expected": 2204,
+        "valid": 2204,
+        "correct": 1241,
+        "accuracy": 0.563067
+      },
+      "地理": {
+        "expected": 205,
+        "valid": 205,
+        "correct": 86,
+        "accuracy": 0.419512
+      },
+      "数学": {
+        "expected": 3088,
+        "valid": 3077,
+        "correct": 742,
+        "accuracy": 0.241144
+      },
+      "物理": {
+        "expected": 595,
+        "valid": 595,
+        "correct": 184,
+        "accuracy": 0.309244
+      },
+      "生物": {
+        "expected": 1093,
+        "valid": 1093,
+        "correct": 403,
+        "accuracy": 0.36871
+      },
+      "英语": {
+        "expected": 837,
+        "valid": 809,
+        "correct": 248,
+        "accuracy": 0.306551
+      },
+      "道德与法治": {
+        "expected": 488,
+        "valid": 488,
+        "correct": 249,
+        "accuracy": 0.510246
+      }
+    }
+  },
+  "note": "选择题来自 BERT 单选/多选基线；填空题来自对方最终 plain 模型；使用官方 textbench_eval 统一重算。"
+}

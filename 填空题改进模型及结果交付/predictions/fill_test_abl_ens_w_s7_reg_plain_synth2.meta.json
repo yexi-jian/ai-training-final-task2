@@ -1,0 +1,17 @@
+{
+  "pred_files": [
+    "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_fb_s7.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_fb_reg.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_plain.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_synth.jsonl"
+  ],
+  "weights": [
+    1.0,
+    1.0,
+    1.0,
+    2.0
+  ],
+  "n": 262,
+  "valid": 262,
+  "output": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_abl_ens_w_s7_reg_plain_synth2.jsonl"
+}

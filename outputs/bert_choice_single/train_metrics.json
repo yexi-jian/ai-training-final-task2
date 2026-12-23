@@ -1,0 +1,30 @@
+{
+  "task": "single",
+  "model": "bert-base-chinese",
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 12,
+  "learning_rate": 2e-05,
+  "max_length": 256,
+  "max_options": 5,
+  "threshold": 0.5,
+  "best_dev_accuracy": 0.36663124335812963,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.370583252324856,
+      "dev_accuracy": 0.3294367693942614
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2455004540505177,
+      "dev_accuracy": 0.36663124335812963
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0561974328452,
+      "dev_accuracy": 0.3655685441020191
+    }
+  ],
+  "elapsed_seconds": 4022.2
+}

@@ -1,0 +1,14 @@
+{
+  "final_model": "mt5-base-zh-fill-plain",
+  "prompt_version": "plain_answer_v1",
+  "selection": "Proposed improved model: single mT5-base-zh fine-tuned with a plain-answer prompt. Among our single-model variants it is the best on dev (EM 5/46, best dev BLEU1 macro 0.2491). The dev-selected weighted ensemble was reported separately as an exploratory ablation that did not generalize to test.",
+  "dev_metrics": {
+    "correct": 5,
+    "expected": 46,
+    "valid": 46,
+    "accuracy_valid": 0.108696,
+    "accuracy_expected": 0.108696,
+    "bleu1_macro": 0.24906153
+  },
+  "test_notes": "Test labels were used only for final scoring; no test data was used for training or hyper-parameter tuning."
+}

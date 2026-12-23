@@ -1,0 +1,15 @@
+{
+  "model_id": "mt5-base-zh-fill-fb-s7",
+  "model_version": "v1",
+  "run_id": "fb_s7",
+  "test_file": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\Predictions_mt5-base-zh-fill-fb-s7_fb_s7.json",
+  "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_fb_s7.jsonl",
+  "config": {
+    "prompt_version": "fill_mt5_prompt_v1",
+    "decoding": "beam=4; max_input_len=1024; max_new_tokens=dynamic; repair_length=False",
+    "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\fb_s7",
+    "test_input_len": 1024,
+    "fill_predictions_file": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_predictions.jsonl"
+  },
+  "seconds": 24.35
+}

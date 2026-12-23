@@ -1,0 +1,28 @@
+{
+  "label": "ensemble",
+  "data_file": "E:\\中级实训\\填空题改进模型及结果交付\\data\\processed\\fill_dev.jsonl",
+  "pred_files": [
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\fb_s7\\dev_predictions.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\fb_reg\\dev_predictions.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\results\\dev_plain.pred.jsonl",
+    "E:\\中级实训\\填空题改进模型及结果交付\\runs\\synth_lr5e5_s42\\dev_predictions.jsonl"
+  ],
+  "weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "expected": 46,
+  "valid": 46,
+  "correct": 6,
+  "accuracy_valid": 0.130435,
+  "accuracy_expected": 0.130435,
+  "coverage": 1.0,
+  "bleu1": {
+    "macro": 0.16742433017724487,
+    "strict_macro": 0.16742433017724487,
+    "corpus": 0.024004479391648688,
+    "valid_questions": 46
+  }
+}

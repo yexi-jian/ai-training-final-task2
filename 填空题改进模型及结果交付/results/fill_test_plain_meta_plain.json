@@ -1,0 +1,21 @@
+{
+  "model_id": "mt5-base-zh-fill-plain",
+  "model_version": "v1",
+  "run_id": "plain",
+  "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\plain_lr5e5_s42",
+  "data_file": "E:\\中级实训\\填空题改进模型及结果交付\\data\\plain\\fill_test_inputs_plain.jsonl",
+  "pred_jsonl": "E:\\中级实训\\填空题改进模型及结果交付\\predictions\\fill_test_pred_plain.jsonl",
+  "config": {
+    "prompt_version": "fill_mt5_plain_v1",
+    "decoding": {
+      "max_input_len": 1024,
+      "batch_size": 4,
+      "num_beams": 4,
+      "max_new_tokens": null,
+      "repair_length": false
+    }
+  },
+  "n": 262,
+  "valid": 229,
+  "seconds": 27.16
+}

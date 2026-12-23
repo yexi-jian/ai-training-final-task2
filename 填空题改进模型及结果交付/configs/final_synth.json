@@ -1,0 +1,6 @@
+{
+  "model_id": "mt5-base-zh-fill-synth",
+  "model_version": "v1",
+  "run_id": "synth_lr5e5_s42",
+  "model_dir": "E:\\中级实训\\填空题改进模型及结果交付\\runs\\synth_lr5e5_s42"
+}
